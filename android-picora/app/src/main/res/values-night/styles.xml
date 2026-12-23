@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Picora" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/picora_secondary_blue</item>
+        <item name="colorPrimaryDark">@color/picora_dark_bg</item>
+        <item name="colorAccent">@color/picora_secondary_blue</item>
+        <item name="android:windowBackground">@color/picora_dark_bg</item>
+        <item name="android:statusBarColor">@color/picora_dark_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#112238</item>
+    </style>
+</resources>

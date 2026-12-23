@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="picora_primary_blue">#1565C0</color>
+    <color name="picora_dark_navy">#0D2B45</color>
+    <color name="picora_secondary_blue">#42A5F5</color>
+    <color name="picora_light_blue">#EAF3FF</color>
+    <color name="picora_background">#F7FAFF</color>
+    <color name="picora_card">#FFFFFF</color>
+    <color name="picora_text_primary">#172B4D</color>
+    <color name="picora_text_secondary">#64748B</color>
+    <color name="picora_border">#DCE7F5</color>
+    <color name="picora_dark_bg">#0A1624</color>
+</resources>
