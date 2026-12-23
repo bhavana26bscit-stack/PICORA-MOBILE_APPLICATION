@@ -1,0 +1,158 @@
+{
+  "hawa_mahal": {
+    "file": "hawa_mahal.jpg",
+    "title": "File:East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Chainwit.",
+    "source": "Wikimedia Commons",
+    "bytes": 310740
+  },
+  "khajuraho": {
+    "file": "khajuraho.jpg",
+    "title": "File:Kandariya Mahadeva Temple, Khajuraho, Madhya Pradesh, India 002.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "WarmaFiesta",
+    "source": "Wikimedia Commons",
+    "bytes": 159104
+  },
+  "mysore_palace": {
+    "file": "mysore_palace.jpg",
+    "title": "File:Front side view of Mysore Palace at Dusk.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Wikimedia Commons contributor",
+    "source": "Wikimedia Commons",
+    "bytes": 119221
+  },
+  "red_fort": {
+    "file": "red_fort.jpg",
+    "title": "File:Delhi fort.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "PerSona77",
+    "source": "Wikimedia Commons",
+    "bytes": 1265354
+  },
+  "taj_mahal": {
+    "file": "taj_mahal.jpg",
+    "title": "File:Taj Mahal (Edited).jpeg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Yann; edited by Jim Carter",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "bytes": 144386
+  },
+  "brihadeeswarar": {
+    "file": "brihadeeswarar.jpg",
+    "title": "File:Brihadisvara Temple during Maha Shivaratri-WUS03611 (edit).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Original: Rainer Halama Derivative work: UnpetitproleX",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+    "bytes": 135040
+  },
+  "hampi": {
+    "file": "hampi.jpg",
+    "title": "File:Wide angle of Galigopuram of Virupaksha Temple, Hampi (04) (cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "iMahesh",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Hampi",
+    "bytes": 135847
+  },
+  "konark": {
+    "file": "konark.jpg",
+    "title": "File:Konarka Temple.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Subham9423",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+    "bytes": 230021
+  },
+  "ellora": {
+    "file": "ellora.jpg",
+    "title": "File:Kailash temple (Ellora cave no 15) at Verul.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Wikimedia Commons contributor",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+    "bytes": 956958
+  },
+  "meenakshi": {
+    "file": "meenakshi.jpg",
+    "title": "File:Meenakshi Amman Temple, Madurai.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "DCSJ",
+    "source": "Wikimedia Commons",
+    "bytes": 387816
+  },
+  "sanchi_stupa": {
+    "file": "sanchi_stupa.jpg",
+    "title": "File:Sanchi Stupa from Eastern gate, Madhya Pradesh.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "https://www.flickr.com/photos/chromatic_aberration/",
+    "source": "Wikimedia Commons",
+    "bytes": 214704
+  },
+  "majuli": {
+    "file": "majuli.jpg",
+    "title": "File:Doriya River of Majuli.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dhrubazaan Photography",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Majuli",
+    "bytes": 159669
+  },
+  "petra": {
+    "file": "petra.jpg",
+    "title": "File:Al Deir Petra.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Azurfrog",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Petra",
+    "bytes": 197773
+  },
+  "angkor_wat": {
+    "file": "angkor_wat.jpg",
+    "title": "File:Angkor Wat.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Bjørn Christian Tørrissen",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "bytes": 240097
+  },
+  "colosseum": {
+    "file": "colosseum.jpg",
+    "title": "File:Colosseo 2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "FeaturedPics",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Colosseum",
+    "bytes": 192547
+  },
+  "great_wall": {
+    "file": "great_wall.jpg",
+    "title": "File:The Great Wall of China at Jinshanling-edit.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Severin.stalder",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "bytes": 211405
+  },
+  "egyptian_pyramids": {
+    "file": "egyptian_pyramids.jpg",
+    "title": "File:Great Pyramid of Giza - Pyramid of Khufu.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Douwe C. van der Zee",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "bytes": 203225
+  },
+  "banarasi_heritage": {
+    "file": "banarasi_heritage.jpg",
+    "title": "File:Ahilya Ghat by the Ganges, Varanasi.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Ken Wieland",
+    "source": "Wikimedia Commons",
+    "page": "https://en.wikipedia.org/wiki/Ghats_in_Varanasi",
+    "bytes": 245652
+  }
+}

@@ -1,0 +1,572 @@
+[
+  {
+    "id": "q1",
+    "topic": "architecture",
+    "relatedHeritageId": "taj_mahal",
+    "correctIndex": 1,
+    "localized": {
+      "en": {
+        "question": "Why do the four minarets of the Taj Mahal lean slightly outward?",
+        "options": [
+          "To catch morning wind inside the dome",
+          "So they fall away from the main tomb in an earthquake",
+          "To match the curve of the Yamuna River",
+          "To make space for hanging lanterns"
+        ],
+        "explanation": "The minarets lean roughly 2 degrees outward as an earthquake safety measure so they would collapse away from the central marble mausoleum."
+      },
+      "ta": {
+        "question": "தாஜ் மஹாலின் நான்கு மினார்களும் ஏன் சற்றே வெளிப்புறமாகச் சாய்ந்துள்ளன?",
+        "options": [
+          "காற்றை உள்ளே இழுப்பதற்காக",
+          "நிலநடுக்கத்தில் மையக் கல்லறைக்கு சேதம் வராமல் தடுக்க",
+          "யமுனை நதியின் வளைவைப் பின்பற்ற",
+          "விளக்குகளைத் தொங்கவிட இடம் பெற"
+        ],
+        "explanation": "நிலநடுக்கத்தின் போது மினார்கள் மையக் குவிமாடத்தின் மீது விழாமல் வெளிப்புறம் விழும் வகையில் 2 டிகிரி சாய்வாகக் கட்டப்பட்டுள்ளன."
+      },
+      "hi": {
+        "question": "ताज महल की चारों मीनारें हल्की बाहर की ओर क्यों झुकी हुई हैं?",
+        "options": [
+          "हवा को गुंबद के भीतर लाने के लिए",
+          "भूकंप आने पर वे मुख्य मकबरे से दूर गिरें इसलिए",
+          "यमुना नदी के मोड़ के अनुरूप दिखने के लिए",
+          "लालटेन लटकाने की जगह बनाने के लिए"
+        ],
+        "explanation": "भूकंप सुरक्षा के लिए मीनारों को लगभग 2 डिग्री बाहर झुकाकर बनाया गया ताकि वे मुख्य गुंबद पर न गिरें।"
+      }
+    }
+  },
+  {
+    "id": "q2",
+    "topic": "temples",
+    "relatedHeritageId": "brihadeeswarar",
+    "correctIndex": 2,
+    "localized": {
+      "en": {
+        "question": "Which historic dynasty constructed the Brihadeeswarar Temple in Thanjavur?",
+        "options": [
+          "Maurya Dynasty",
+          "Gupta Dynasty",
+          "Chola Dynasty",
+          "Chandela Dynasty"
+        ],
+        "explanation": "Raja Raja Chola I commissioned the Brihadeeswarar Temple around 1010 CE using interlocking granite blocks without mortar."
+      },
+      "ta": {
+        "question": "தஞ்சாவூர் பிரகதீஸ்வரர் கோவிலைக் கட்டிய அரச வம்சம் எது?",
+        "options": [
+          "மௌரிய வம்சம்",
+          "குப்த வம்சம்",
+          "சோழ வம்சம்",
+          "சந்தேல வம்சம்"
+        ],
+        "explanation": "முதலாம் இராஜராஜ சோழனால் கி.பி. 1010-ல் இக்கோவில் சுண்ணாம்புக் கலவையின்றி கருங்கற்களால் கட்டப்பட்டது."
+      },
+      "hi": {
+        "question": "तंजौर का बृहदेश्वर मंदिर किस ऐतिहासिक राजवंश ने बनवाया था?",
+        "options": [
+          "मौर्य वंश",
+          "गुप्त वंश",
+          "चोल वंश",
+          "चंदेल वंश"
+        ],
+        "explanation": "राजा राजराज चोल प्रथम ने लगभग 1010 ईस्वी में बिना गारे के जुड़े ग्रेनाइट पत्थरों से इस मंदिर का निर्माण करवाया।"
+      }
+    }
+  },
+  {
+    "id": "q3",
+    "topic": "monuments",
+    "relatedHeritageId": "hampi",
+    "correctIndex": 0,
+    "localized": {
+      "en": {
+        "question": "On which Indian currency note is the Hampi Stone Chariot featured?",
+        "options": [
+          "₹50 note",
+          "₹100 note",
+          "₹200 note",
+          "₹500 note"
+        ],
+        "explanation": "India's ₹50 banknote celebrates the iconic granite Stone Chariot of Vittala Temple in Hampi, Karnataka."
+      },
+      "ta": {
+        "question": "ஹம்பி கல் தேர் எந்த இந்திய ரூபாய் தாளில் இடம்பெற்றுள்ளது?",
+        "options": [
+          "₹50 தாள்",
+          "₹100 தாள்",
+          "₹200 தாள்",
+          "₹500 தாள்"
+        ],
+        "explanation": "கர்நாடகாவின் ஹம்பி விட்டல கோவில் கல் தேர் இந்தியாவின் ₹50 ரூபாய் தாளில் அச்சிடப்பட்டுள்ளது."
+      },
+      "hi": {
+        "question": "हम्पी का पत्थर रथ भारत के किस करेंसी नोट पर अंकित है?",
+        "options": [
+          "₹50 का नोट",
+          "₹100 का नोट",
+          "₹200 का नोट",
+          "₹500 का नोट"
+        ],
+        "explanation": "भारत के ₹50 के नोट पर कर्नाटक स्थित हम्पी के प्रसिद्ध पत्थर रथ का चित्र बना है।"
+      }
+    }
+  },
+  {
+    "id": "q4",
+    "topic": "temples",
+    "relatedHeritageId": "konark",
+    "correctIndex": 3,
+    "localized": {
+      "en": {
+        "question": "How do the carved stone wheels of Konark Sun Temple help measure time?",
+        "options": [
+          "By counting rainwater droplets",
+          "By rotating with ocean winds",
+          "By reflecting moonlight at night",
+          "By acting as sundials using spoke shadows"
+        ],
+        "explanation": "The spokes and carved medallions of Konark's 24 chariot wheels act as accurate sundials when sunlight casts shadows across them."
+      },
+      "ta": {
+        "question": "கோனார்க் சூரியக் கோவிலின் சக்கரங்கள் எவ்வாறு நேரத்தைக் கணக்கிடுகின்றன?",
+        "options": [
+          "மழைத்துளிகளை எண்ணுவதால்",
+          "கடல் காற்றில் சுழல்வதால்",
+          "நிலவொளியைப் பிரதிபலிப்பதால்",
+          "ஆரக்கால் நிழலைப் பயன்படுத்தும் சூரியக் கடிகாரமாக"
+        ],
+        "explanation": "சக்கரங்களின் ஆரக்கால்களில் விழும் சூரிய நிழலின் கோணத்தைக் கொண்டு நேரத்தைத் துல்லியமாக அறியலாம்."
+      },
+      "hi": {
+        "question": "कोणार्क सूर्य मंदिर के नक्काशीदार पहिये समय बताने में कैसे मदद करते हैं?",
+        "options": [
+          "बारिश की बूँदों को गिनकर",
+          "समुद्री हवा से घूमकर",
+          "चाँदनी को परावर्तित करके",
+          "तीलियों की छाया से धूपघड़ी की तरह कार्य करके"
+        ],
+        "explanation": "कोणार्क के 24 पहियों की तीलियाँ सूर्य के प्रकाश में धूपघड़ी (सनडायल) की तरह सटीक समय दर्शाती हैं।"
+      }
+    }
+  },
+  {
+    "id": "q5",
+    "topic": "temples",
+    "relatedHeritageId": "ellora",
+    "correctIndex": 1,
+    "localized": {
+      "en": {
+        "question": "What makes the Kailasa Temple at Ellora structurally unique?",
+        "options": [
+          "It floats on a lake",
+          "It was carved top-down from one single basalt cliff",
+          "It is built entirely from bamboo",
+          "It was assembled from imported marble"
+        ],
+        "explanation": "Artisans removed over 200,000 tons of volcanic basalt rock starting from the roof peak down to the floor to create a single monolithic temple."
+      },
+      "ta": {
+        "question": "எல்லோரா கைலாசநாதர் கோவிலின் தனித்துவமான சிறப்பு என்ன?",
+        "options": [
+          "அது ஏரியில் மிதக்கிறது",
+          "ஒரே பாறையை மேலிருந்து கீழாகக் குடைந்து செதுக்கப்பட்டது",
+          "முழுவதும் மூங்கிலால் கட்டப்பட்டது",
+          "வெளிநாட்டுப் பளிங்கால் உருவானது"
+        ],
+        "explanation": "ஒரே எரிமலைப் பாறையிலிருந்து சுமார் 2 லட்சம் டன் கல்லை அகற்றி மேலிருந்து கீழாகச் செதுக்கப்பட்ட கோவிலாகும்."
+      },
+      "hi": {
+        "question": "एलोरा के कैलाश मंदिर को वास्तुशिल्प की दृष्टि से क्या अनूठा बनाता है?",
+        "options": [
+          "यह झील पर तैरता है",
+          "इसे एक ही चट्टान को ऊपर से नीचे काटकर बनाया गया",
+          "यह पूरी तरह बाँस से बना है",
+          "इसे आयातित संगमरमर से जोड़ा गया"
+        ],
+        "explanation": "कारीगरों ने एक ही बेसाल्ट पहाड़ी को शिखर से आंगन तक काटकर इस विशाल एकाश्म मंदिर का निर्माण किया।"
+      }
+    }
+  },
+  {
+    "id": "q6",
+    "topic": "architecture",
+    "relatedHeritageId": "hawa_mahal",
+    "correctIndex": 2,
+    "localized": {
+      "en": {
+        "question": "Why does Hawa Mahal in Jaipur have 953 small latticed windows (jharokhas)?",
+        "options": [
+          "To store grain sacks",
+          "To launch fireworks",
+          "To allow cool breezes and discreet street viewing",
+          "To block all sunlight"
+        ],
+        "explanation": "The honeycomb jharokhas draw cooling air naturally inside while allowing royal women to observe Jaipur's festivals comfortably."
+      },
+      "ta": {
+        "question": "ஜெய்ப்பூர் ஹவா மஹாலில் 953 சிறிய சாளரங்கள் (ஜரோகாக்கள்) அமைக்கப்பட்ட காரணம் என்ன?",
+        "options": [
+          "தானிய மூட்டைகளைச் சேமிக்க",
+          "பட்டாசு வெடிக்க",
+          "குளிர்ந்த காற்றும் தெரு விழாக்களைப் பார்க்கும் வசதியும் பெற",
+          "வெளிச்சத்தை முழுமையாகத் தடுக்க"
+        ],
+        "explanation": "தேன்கூடு போன்ற இச்சாளரங்கள் இயற்கைக் காற்றைக் குளிர்வித்து, அரண்மனைப் பெண்கள் விழாக்களை ரசிக்க உதவின."
+      },
+      "hi": {
+        "question": "जयपुर के हवा महल में 953 छोटे झरोखे क्यों बनाए गए थे?",
+        "options": [
+          "अनाज रखने के लिए",
+          "आतिशबाज़ी के लिए",
+          "ठंडी हवा के प्रवाह और उत्सव देखने के लिए",
+          "सूरज की रोशनी पूरी तरह रोकने के लिए"
+        ],
+        "explanation": "मधुमक्खी के छत्ते जैसे ये झरोखे प्राकृतिक हवा से महल को ठंडा रखते हैं और पर्दे में रहते हुए बाज़ार के दृश्य दिखाते हैं।"
+      }
+    }
+  },
+  {
+    "id": "q7",
+    "topic": "monuments",
+    "relatedHeritageId": "sanchi_stupa",
+    "correctIndex": 0,
+    "localized": {
+      "en": {
+        "question": "Which Mauryan emperor originally commissioned the Great Stupa at Sanchi?",
+        "options": [
+          "Emperor Ashoka",
+          "Emperor Akbar",
+          "Emperor Harsha",
+          "Raja Bhoja"
+        ],
+        "explanation": "Emperor Ashoka commissioned the Great Stupa in the 3rd century BCE to preserve Buddhist relics and promote dharma and peace."
+      },
+      "ta": {
+        "question": "சாஞ்சி பெருந்தூபியைத் தொடங்கி வைத்த மௌரியப் பேரரசர் யார்?",
+        "options": [
+          "பேரரசர் அசோகர்",
+          "பேரரசர் அக்பர்",
+          "பேரரசர் ஹர்ஷர்",
+          "ராஜா போஜர்"
+        ],
+        "explanation": "கி.மு. 3-ஆம் நூற்றாண்டில் பேரரசர் அசோகர் பௌத்தத் தர்மத்தையும் அமைதியையும் பரப்ப சாஞ்சி தூபியைத் தொடங்கினார்."
+      },
+      "hi": {
+        "question": "सांची के महान स्तूप की शुरुआत किस मौर्य सम्राट ने की थी?",
+        "options": [
+          "सम्राट अशोक",
+          "सम्राट अकबर",
+          "सम्राट हर्ष",
+          "राजा भोज"
+        ],
+        "explanation": "तीसरी शताब्दी ईसा पूर्व में सम्राट अशोक ने बौद्ध अवशेषों के संरक्षण और शांति प्रसार हेतु सांची स्तूप का निर्माण कराया।"
+      }
+    }
+  },
+  {
+    "id": "q8",
+    "topic": "living_heritage",
+    "relatedHeritageId": "majuli",
+    "correctIndex": 3,
+    "localized": {
+      "en": {
+        "question": "Which classical Indian dance form flourished in the Satra monasteries of Majuli, Assam?",
+        "options": [
+          "Kathak",
+          "Kuchipudi",
+          "Mohiniyattam",
+          "Sattriya"
+        ],
+        "explanation": "Sattriya dance evolved in the Neo-Vaishnavite Satras of Majuli founded by Srimanta Sankardeva in the 16th century."
+      },
+      "ta": {
+        "question": "அசாமின் மாஜுலி சத்ரா மடங்களில் வளர்ந்த செவ்வியல் நடன வடிவம் எது?",
+        "options": [
+          "கதக்",
+          "குச்சிப்புடி",
+          "மோகினியாட்டம்",
+          "சத்ரியா"
+        ],
+        "explanation": "ஸ்ரீமந்த சங்கரதேவரின் சத்ரா மடங்களில் 16-ஆம் நூற்றாண்டில் சத்ரியா நடனம் வளர்ச்சியடைந்தது."
+      },
+      "hi": {
+        "question": "असम के माजुली स्थित सत्र मठों में कौन-सा शास्त्रीय नृत्य विकसित हुआ?",
+        "options": [
+          "कथक",
+          "कुचिपुड़ी",
+          "मोहिनीअट्टम",
+          "सत्रिया"
+        ],
+        "explanation": "श्रीमंत शंकरदेव द्वारा स्थापित माजुली के सत्रों में 16वीं शताब्दी के दौरान सत्रिया नृत्य परंपरा का विकास हुआ।"
+      }
+    }
+  },
+  {
+    "id": "q9",
+    "topic": "temples",
+    "relatedHeritageId": "meenakshi",
+    "correctIndex": 1,
+    "localized": {
+      "en": {
+        "question": "What traditional shape inspired the historic city layout surrounding Madurai's Meenakshi Temple?",
+        "options": [
+          "A triangle",
+          "A blooming lotus",
+          "A crescent moon",
+          "A single straight road"
+        ],
+        "explanation": "Old Madurai was planned in concentric squares expanding around the Meenakshi Amman Temple like petals of a lotus."
+      },
+      "ta": {
+        "question": "மதுரை மீனாட்சி அம்மன் கோவிலைச் சுற்றியுள்ள நகரமைப்பு எந்த வடிவத்தை ஒத்தது?",
+        "options": [
+          "முக்கோணம்",
+          "மலர்ந்த தாமரை",
+          "பிறை நிலா",
+          "ஒரே நேர் சாலை"
+        ],
+        "explanation": "பழைய மதுரை நகரம் மீனாட்சி கோவிலை மையமாகக் கொண்டு தாமரை இதழ்களைப் போலச் சதுர வளையங்களில் அமைக்கப்பட்டது."
+      },
+      "hi": {
+        "question": "मदुरै के मीनाक्षी मंदिर के चारों ओर बसे प्राचीन नगर की बनावट किस आकार से प्रेरित है?",
+        "options": [
+          "त्रिकोण",
+          "खिला हुआ कमल",
+          "अर्धचंद्र",
+          "एक सीधी सड़क"
+        ],
+        "explanation": "प्राचीन मदुरै को मीनाक्षी मंदिर के चारों ओर कमल की पंखुड़ियों की भाँति संकेंद्रित वर्गों में बसाया गया था।"
+      }
+    }
+  },
+  {
+    "id": "q10",
+    "topic": "architecture",
+    "relatedHeritageId": "khajuraho",
+    "correctIndex": 0,
+    "localized": {
+      "en": {
+        "question": "Which architectural style are the towering spires (shikharas) of Khajuraho known for?",
+        "options": [
+          "Nagara style",
+          "Art Deco style",
+          "Colonial style",
+          "Minimalist glass style"
+        ],
+        "explanation": "Khajuraho's Chandela temples exemplify the North Indian Nagara style, known for clustered rising spires that echo mountain peaks."
+      },
+      "ta": {
+        "question": "கஜுராஹோ கோவில்களின் உயர்ந்த சிகரங்கள் எந்தக் கட்டிடக்கலைப் பாணியைச் சேர்ந்தவை?",
+        "options": [
+          "நாகரப் பாணி",
+          "ஆர்ட் டெக்கோ பாணி",
+          "காலனித்துவப் பாணி",
+          "நவீன கண்ணாடிப் பாணி"
+        ],
+        "explanation": "மலைச்சிகரங்களைப் போல உயரும் கஜுராஹோ சிகரங்கள் வட இந்திய நாகரக் கட்டிடக்கலையின் சிறந்த எடுத்துக்காட்டாகும்."
+      },
+      "hi": {
+        "question": "खजुराहो मंदिरों के ऊँचे शिखर किस प्रमुख वास्तुकला शैली का उदाहरण हैं?",
+        "options": [
+          "नागर शैली",
+          "आर्ट डेको शैली",
+          "औपनिवेशिक शैली",
+          "आधुनिक काँच शैली"
+        ],
+        "explanation": "चंदेल शासकों द्वारा बने खजुराहो मंदिर उत्तर भारतीय नागर शैली की शिखर रचना के लिए प्रसिद्ध हैं।"
+      }
+    }
+  },
+  {
+    "id": "q11",
+    "topic": "monuments",
+    "relatedHeritageId": "petra",
+    "correctIndex": 2,
+    "localized": {
+      "en": {
+        "question": "Which ancient civilization carved the rose-red sandstone city of Petra in Jordan?",
+        "options": [
+          "Vikings",
+          "Aztecs",
+          "Nabataeans",
+          "Polynesians"
+        ],
+        "explanation": "The Nabataeans carved Petra directly into southern Jordan’s sandstone cliffs and engineered clever rainwater cisterns."
+      },
+      "ta": {
+        "question": "ஜோர்டானின் பெட்ரா பாறை நகரத்தைச் செதுக்கிய பண்டைய நாகரிகம் எது?",
+        "options": [
+          "வைக்கிங்",
+          "ஆஸ்டெக்",
+          "நபாத்தியர்கள்",
+          "பாலினேசியர்கள்"
+        ],
+        "explanation": "நபாத்தியர்கள் தெற்கு ஜோர்டானின் மணற்கல் பாறைகளில் பெட்ரா நகரத்தைச் செதுக்கி மழைநீர் சேமிப்பை உருவாக்கினர்."
+      },
+      "hi": {
+        "question": "जॉर्डन के गुलाबी बलुआ पत्थर वाले शहर पेट्रा को किस प्राचीन सभ्यता ने तराशा था?",
+        "options": [
+          "वाइकिंग",
+          "एज़्टेक",
+          "नबातियन",
+          "पॉलीनेशियन"
+        ],
+        "explanation": "नबातियन सभ्यता ने पेट्रा को चट्टानों से काटकर बनाया और उन्नत जल-संचयन प्रणालियाँ विकसित कीं।"
+      }
+    }
+  },
+  {
+    "id": "q12",
+    "topic": "temples",
+    "relatedHeritageId": "angkor_wat",
+    "correctIndex": 1,
+    "localized": {
+      "en": {
+        "question": "Which direction does the main entrance of Angkor Wat uniquely face?",
+        "options": [
+          "North",
+          "West",
+          "East",
+          "Directly straight up"
+        ],
+        "explanation": "Unlike most Khmer temples, Angkor Wat faces west toward the setting sun and sits inside a 5-km moat."
+      },
+      "ta": {
+        "question": "அங்கோர் வாட் கோவிலின் முதன்மை நுழைவாயில் எந்தத் திசையை நோக்கி அமைந்துள்ளது?",
+        "options": [
+          "வடக்கு",
+          "மேற்கு",
+          "கிழக்கு",
+          "நேர் மேல்"
+        ],
+        "explanation": "பெரும்பாலான கெமர் கோவில்கள் போலின்றி அங்கோர் வாட் மேற்குத் திசையை நோக்கி அமைந்துள்ளது."
+      },
+      "hi": {
+        "question": "अंगकोर वाट का मुख्य प्रवेश द्वार विशेष रूप से किस दिशा की ओर उन्मुख है?",
+        "options": [
+          "उत्तर",
+          "पश्चिम",
+          "पूर्व",
+          "ऊपर की ओर"
+        ],
+        "explanation": "अधिकांश खमेर मंदिरों के विपरीत अंगकोर वाट पश्चिम दिशा की ओर बना है।"
+      }
+    }
+  },
+  {
+    "id": "q13",
+    "topic": "monuments",
+    "relatedHeritageId": "colosseum",
+    "correctIndex": 0,
+    "localized": {
+      "en": {
+        "question": "Which modern public structures were inspired by the crowd-flow arches of Rome’s Colosseum?",
+        "options": [
+          "Modern sports stadiums",
+          "Submarine docks",
+          "Suspension bridges",
+          "Glass skyscrapers"
+        ],
+        "explanation": "The Colosseum’s numbered radial arches allowed 50,000 spectators to enter and exit quickly—inspiring modern stadium design."
+      },
+      "ta": {
+        "question": "ரோமின் கொலோசியம் நுழைவு வளைவுகள் இன்றைய எந்தக் கட்டிடங்களுக்கு உத்வேகம் அளித்தன?",
+        "options": [
+          "நவீன விளையாட்டு மைதானங்கள்",
+          "நீர்மூழ்கித் துறைமுகங்கள்",
+          "தொங்கு பாலங்கள்",
+          "கண்ணாடி வானளாவிகள்"
+        ],
+        "explanation": "50,000 பார்வையாளர்கள் எளிதாக வெளியேறும் வளைவு அமைப்பே இன்றைய ஸ்டேடியங்களுக்கு அடிப்படை."
+      },
+      "hi": {
+        "question": "रोम के कोलोसियम के मेहराबों ने आज की किस संरचना को प्रेरित किया?",
+        "options": [
+          "आधुनिक खेल स्टेडियम",
+          "पनडुब्बी बंदरगाह",
+          "झूलते पुल",
+          "काँच की गगनचुंबी इमारतें"
+        ],
+        "explanation": "कोलोसियम के संख्याबद्ध प्रवेश मेहराब आधुनिक स्टेडियमों में भीड़ प्रबंधन के डिज़ाइन की प्रेरणा हैं।"
+      }
+    }
+  },
+  {
+    "id": "q14",
+    "topic": "architecture",
+    "relatedHeritageId": "great_wall",
+    "correctIndex": 3,
+    "localized": {
+      "en": {
+        "question": "How did guards along the Great Wall of China quickly relay warnings across mountain ridges?",
+        "options": [
+          "Using carrier fish",
+          "Using mirrors under water",
+          "By rolling giant stones",
+          "Using smoke by day and firelight by night"
+        ],
+        "explanation": "Watchtowers perched on ridge crests relayed rapid smoke and fire signals along the defensive line."
+      },
+      "ta": {
+        "question": "சீனப் பெருஞ்சுவரில் காவலர்கள் எவ்வாறு விரைவாகச் செய்தி பரிமாறினர்?",
+        "options": [
+          "மீன்கள் மூலம்",
+          "நீருக்குள் கண்ணாடிகள்",
+          "பாறைகளை உருட்டி",
+          "பகலில் புகை மற்றும் இரவில் தீ மூலம்"
+        ],
+        "explanation": "மலை உச்சிக் கோபுரங்களில் பகலில் புகையும் இரவில் நெருப்பும் எச்சரிக்கை சைகைகளாகப் பயன்பட்டன."
+      },
+      "hi": {
+        "question": "चीन की विशाल दीवार के प्रहरी पहाड़ियों के पार चेतावनी संदेश कैसे भेजते थे?",
+        "options": [
+          "मछलियों से",
+          "पानी में दर्पण से",
+          "बड़े पत्थर लुढ़काकर",
+          "दिन में धुएँ और रात में आग से"
+        ],
+        "explanation": "ऊँची चोटियों पर बने बुर्ज दिन में धुआँ और रात में आग जलाकर तुरंत संदेश पहुँचाते थे।"
+      }
+    }
+  },
+  {
+    "id": "q15",
+    "topic": "living_heritage",
+    "relatedHeritageId": "banarasi_heritage",
+    "correctIndex": 2,
+    "localized": {
+      "en": {
+        "question": "Along which sacred river do the historic Banarasi ghats of Varanasi rise?",
+        "options": [
+          "River Narmada",
+          "River Godavari",
+          "River Ganges (Ganga)",
+          "River Kaveri"
+        ],
+        "explanation": "Varanasi’s more than 80 sandstone ghats curve gracefully along the River Ganges, framing living rituals and Banarasi silk weaving traditions."
+      },
+      "ta": {
+        "question": "வாரணாசியின் வரலாற்றுப் படித்துறைகள் எந்தப் புனித நதிக்கரையில் அமைந்துள்ளன?",
+        "options": [
+          "நர்மதை",
+          "கோதாவரி",
+          "கங்கை",
+          "காவேரி"
+        ],
+        "explanation": "80-க்கும் மேற்பட்ட படித்துறைகளும் பனாரசி பட்டு நெசவு மரபும் கங்கைக் கரையில் தழைக்கின்றன."
+      },
+      "hi": {
+        "question": "वाराणसी के ऐतिहासिक बनारसी घाट किस पवित्र नदी के किनारे स्थित हैं?",
+        "options": [
+          "नर्मदा",
+          "गोदावरी",
+          "गंगा",
+          "कावेरी"
+        ],
+        "explanation": "वाराणसी के 80 से अधिक घाट पवित्र गंगा नदी के तट पर बसे हैं।"
+      }
+    }
+  }
+]

@@ -1,0 +1,992 @@
+[
+  {
+    "id": "taj_mahal",
+    "category": "monument",
+    "era": "Mughal (1632–1653 CE)",
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "latitude": 27.1751,
+    "longitude": 78.0421,
+    "yearLabel": "1632 CE",
+    "assetImage": "assets/images/heritage/taj_mahal.jpg",
+    "localized": {
+      "en": {
+        "title": "Taj Mahal",
+        "subtitle": "Agra, Uttar Pradesh • Ivory-white marble mausoleum",
+        "explanation": "Commissioned by Mughal Emperor Shah Jahan in memory of Mumtaz Mahal, the Taj Mahal blends Persian, Islamic, and Indian architectural traditions in perfect symmetry along the Yamuna River.",
+        "culturalConnection": "Its pietra dura marble inlays—crafted by local artisans using lapis lazuli, jade, and carnelian—reflect Agra's enduring heritage of stone craftsmanship passed down across generations.",
+        "historicalImportance": "A UNESCO World Heritage Site and symbol of Mughal engineering, the mausoleum demonstrates advanced structural balance, optical illusion lettering, and formal Charbagh garden planning.",
+        "illustrativeExample": "Stand at the central reflecting pool during golden hour: notice how the minarets lean slightly outward so that in an earthquake they fall away from the main dome.",
+        "facts": [
+          "Over 20,000 artisans and master builders worked for roughly 22 years to complete the complex.",
+          "The four minarets tilt about 2 degrees outward to protect the central tomb.",
+          "Its marble appears soft pink at dawn, bright white at noon, and warm gold at sunset."
+        ],
+        "photoCredit": "Photo by Yann; edited by Jim Carter • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "தாஜ் மஹால்",
+        "subtitle": "ஆக்ரா, உத்தரப் பிரதேசம் • பளிங்கு கல்லறை",
+        "explanation": "முகலாயப் பேரரசர் ஷாஜகான் மும்தாஜ் மஹாலின் நினைவாகக் கட்டிய தாஜ் மஹால், பாரசீக மற்றும் இந்தியக் கட்டிடக்கலை மரபுகளின் சமச்சீர் சங்கமமாக யமுனை நதிக்கரையில் அமைந்துள்ளது.",
+        "culturalConnection": "பளிங்குக் கல்லில் விலையுயர்ந்த கற்களைப் பதிக்கும் பியட்ரா துரா கலை, தலைமுறைகளாக ஆக்ரா கைவினைஞர்களின் வாழும் பண்பாட்டு மரபாகத் தொடர்கிறது.",
+        "historicalImportance": "யுனெஸ்கோ உலக பாரம்பரியத் தளமான இது, முகலாயப் பொறியியல், சார்-பாக் தோட்ட அமைப்பு மற்றும் கலை நுட்பத்தின் உச்சத்தை வெளிப்படுத்துகிறது.",
+        "illustrativeExample": "அதிகாலை அல்லது மாலை நேரத்தில் நீர்க்குளத்தின் மையத்திலிருந்து பார்த்தால், நான்கு மினார்கள் சற்றே வெளிப்புறமாகச் சாய்ந்திருப்பதை அறியலாம்.",
+        "facts": [
+          "இதை உருவாக்க 20,000-க்கும் மேற்பட்ட கைவினைஞர்கள் சுமார் 22 ஆண்டுகள் பணியாற்றினர்.",
+          "நிலநடுக்கத்தில் மையக் குவிமாடத்தைப் பாதுகாக்க மினார்கள் 2 டிகிரி வெளிப்புறம் சாய்ந்துள்ளன.",
+          "சூரிய ஒளிக்கு ஏற்ப பளிங்கு இளஞ்சிவப்பு, வெண்மை மற்றும் தங்க நிறமாக மாறித் தோன்றும்."
+        ],
+        "photoCredit": "Photo by Yann; edited by Jim Carter • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "ताज महल",
+        "subtitle": "आगरा, उत्तर प्रदेश • श्वेत संगमरमर मकबरा",
+        "explanation": "मुग़ल सम्राट शाहजहाँ द्वारा मुमताज़ महल की स्मृति में निर्मित ताज महल यमुना नदी के किनारे फ़ारसी, इस्लामी और भारतीय वास्तुकला के अद्भुत संतुलन का प्रतीक है।",
+        "culturalConnection": "संगमरमर पर अर्ध-कीमती पत्थरों से की गई पिएत्रा ड्यूरा जड़ाई आज भी आगरा के स्थानीय कारीगर परिवारों की जीवंत सांस्कृतिक पहचान है।",
+        "historicalImportance": "यूनेस्को विश्व धरोहर स्थल ताज महल मुग़ल इंजीनियरिंग, सममित चारबाग उद्यान और प्रकाशीय कला कौशल का सर्वोत्तम उदाहरण माना जाता है।",
+        "illustrativeExample": "सूर्योदय या सूर्यास्त के समय जल कुंड के मध्य खड़े होकर देखें: चारों मीनारें हल्की बाहर की ओर झुकी हैं ताकि भूकंप में मुख्य गुंबद सुरक्षित रहे।",
+        "facts": [
+          "इसके निर्माण में लगभग 20,000 कारीगरों ने करीब 22 वर्षों तक कार्य किया।",
+          "चारों मीनारें लगभग 2 डिग्री बाहर की ओर झुकी बनाई गई हैं।",
+          "दिन के अलग-अलग समय में यह संगमरमर गुलाबी, चमकदार सफेद और सुनहरा दिखाई देता है।"
+        ],
+        "photoCredit": "Photo by Yann; edited by Jim Carter • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "brihadeeswarar",
+    "category": "temple",
+    "era": "Chola Dynasty (1010 CE)",
+    "region": "South",
+    "state": "Tamil Nadu",
+    "latitude": 10.7828,
+    "longitude": 79.1318,
+    "yearLabel": "1010 CE",
+    "assetImage": "assets/images/heritage/brihadeeswarar.jpg",
+    "localized": {
+      "en": {
+        "title": "Brihadeeswarar Temple",
+        "subtitle": "Thanjavur, Tamil Nadu • Great Living Chola Temple",
+        "explanation": "Built by Raja Raja Chola I, the 'Big Temple' rises 66 metres in carved granite without any binding mortar, using precision interlocking stones that have withstood a millennium.",
+        "culturalConnection": "The temple walls preserve Chola bronze traditions, Bharatanatyam dance mudras (karanas), and Tamil inscriptions recording everyday community festivals, music, and local guilds.",
+        "historicalImportance": "Part of the UNESCO Great Living Chola Temples, it stands as a triumph of South Indian Dravidian architecture, metallurgy, fresco painting, and civic administration.",
+        "illustrativeExample": "Zoom in on the towering vimana: even from the courtyard, its pyramidal tiers step inward so cleanly that local light brings carved sculptures to life at dusk.",
+        "facts": [
+          "Constructed from roughly 130,000 tons of granite hauled from quarries tens of kilometres away.",
+          "The monolithic capstone (kumbam) at the top weighs around 80 tons.",
+          "Detailed Tamil inscriptions on the base act as an encyclopaedia of Chola society and dance."
+        ],
+        "photoCredit": "Photo by Original: Rainer Halama Derivative work: UnpetitproleX • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "பிரகதீஸ்வரர் கோவில் (பெரிய கோவில்)",
+        "subtitle": "தஞ்சாவூர், தமிழ்நாடு • சோழர் கட்டிடக்கலை அதிசயம்",
+        "explanation": "முதலாம் இராஜராஜ சோழனால் கி.பி. 1010-ல் கட்டப்பட்ட பெரிய கோவில், சிமெண்ட் அல்லது சுண்ணாம்பு இன்றி ஒன்றோடொன்று பொருந்தும் கருங்கற்களால் 66 மீட்டர் உயரத்தில் எழுப்பப்பட்டது.",
+        "culturalConnection": "இங்குள்ள கல்வெட்டுகளும் சுவரோவியங்களும் பரதநாட்டியக் கரணங்கள், இசை, திருவிழாக்கள் மற்றும் பண்டைய தமிழ்ச் சமூகத்தின் அன்றாட வாழ்க்கையைப் பதிவு செய்கின்றன.",
+        "historicalImportance": "யுனெஸ்கோவின் வாழும் சோழர் கோவில்களில் ஒன்றான இது, திராவிடக் கட்டிடக்கலை, வெண்கலச் சிற்பக்கலை மற்றும் நகர நிர்வாகத்தின் சிகரமாகத் திகழ்கிறது.",
+        "illustrativeExample": "மாலை வெயிலில் விமானக் கோபுரத்தைக் கவனியுங்கள்: அதன் அடுக்குச் சிற்பங்கள் நிழலொளி மாறுபாட்டில் உயிர்ப்போடு காட்சியளிக்கும்.",
+        "facts": [
+          "சுமார் 1,30,000 டன் கருங்கல் கொண்டு இக்கோவில் கட்டப்பட்டுள்ளது.",
+          "விமானத்தின் உச்சியில் உள்ள கும்பக் கல் சுமார் 80 டன் எடையுடையது.",
+          "அடித்தளக் கல்வெட்டுகள் சோழர் கால நடனமும் சமூக வரலாறும் கூறும் ஆவணங்களாகும்."
+        ],
+        "photoCredit": "Photo by Original: Rainer Halama Derivative work: UnpetitproleX • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "बृहदेश्वर मंदिर",
+        "subtitle": "तंजौर, तमिलनाडु • महान जीवंत चोल मंदिर",
+        "explanation": "राजा राजराज चोल प्रथम द्वारा 1010 ईस्वी में निर्मित यह 'बड़ा मंदिर' बिना किसी गारे के आपस में जुड़े ग्रेनाइट पत्थरों से 66 मीटर ऊँचा बनाया गया है।",
+        "culturalConnection": "मंदिर की दीवारों पर उकेरे गए तमिल अभिलेख, भित्तिचित्र और भरतनाट्यम की मुद्राएँ चोल समाज के संगीत, नृत्य और उत्सवों की कहानी सुनाती हैं।",
+        "historicalImportance": "यूनेस्को के महान जीवंत चोल मंदिरों में शामिल यह स्थल दक्षिण भारतीय द्रविड़ वास्तुकला और धातु कला की सर्वोच्च उपलब्धि है।",
+        "illustrativeExample": "शाम की धूप में ऊँचे विमान को देखें: पत्थरों की सटीक तराश पर गिरती रोशनी हर नक्काशी को गहराई प्रदान करती है।",
+        "facts": [
+          "इसके निर्माण में लगभग 1,30,000 टन ग्रेनाइट पत्थर का उपयोग हुआ था।",
+          "शिखर का विशाल कुंभम पत्थर लगभग 80 टन वजनी माना जाता है।",
+          "मंदिर के आधार पर खुदे अभिलेख चोल संस्कृति का विश्वकोश माने जाते हैं।"
+        ],
+        "photoCredit": "Photo by Original: Rainer Halama Derivative work: UnpetitproleX • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "hampi",
+    "category": "monument",
+    "era": "Vijayanagara Empire (15th–16th c.)",
+    "region": "South",
+    "state": "Karnataka",
+    "latitude": 15.335,
+    "longitude": 76.46,
+    "yearLabel": "15th c. CE",
+    "assetImage": "assets/images/heritage/hampi.jpg",
+    "localized": {
+      "en": {
+        "title": "Hampi Stone Chariot",
+        "subtitle": "Vijayanagara, Karnataka • Sacred granite shrine",
+        "explanation": "Standing inside the Vittala Temple courtyard, the Hampi Stone Chariot is a shrine carved to resemble a processional temple chariot dedicated to Garuda.",
+        "culturalConnection": "Surrounding boulder hills, musical pillars, and bazaar ruins show how pilgrims, traders, and sculptors turned Hampi into one of the richest cultural crossroads of medieval Asia.",
+        "historicalImportance": "A UNESCO World Heritage landscape spanning over 1,600 remains of the Vijayanagara capital, showcasing civic water tanks, royal enclosures, and vibrant market streets.",
+        "illustrativeExample": "Look closely at the seams between stone blocks: the carving mimics a single monolith even though it is cleverly assembled from fitted granite sections.",
+        "facts": [
+          "Its giant granite wheels were originally sculpted to resemble ornate wooden chariot wheels.",
+          "The Vittala complex nearby features 56 'musical pillars' that emit tonal chimes when gently tapped.",
+          "The Hampi Stone Chariot is featured on India's ₹50 currency note."
+        ],
+        "photoCredit": "Photo by iMahesh • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "ஹம்பி கல் தேர்",
+        "subtitle": "விஜயநகரம், கர்நாடகா • கருங்கல் சிற்பக் கோவில்",
+        "explanation": "விட்டல கோவில் வளாகத்தில் அமைந்துள்ள ஹம்பி கல் தேர், கருடனுக்காக உருவாக்கப்பட்ட தேர் வடிவிலான ஒரு அற்புதமான கருங்கல் சன்னதியாகும்.",
+        "culturalConnection": "சூழ்ந்துள்ள பாறைக் குன்றுகள், இசைத் தூண்கள் மற்றும் பழைய அங்காடி வீதிகள், விஜயநகரப் பேரரசின் செழிப்பான வர்த்தக மற்றும் பக்திப் பண்பாட்டை உணர்த்துகின்றன.",
+        "historicalImportance": "யுனெஸ்கோ பாரம்பரியத் தளமான ஹம்பி, 1,600-க்கும் மேற்பட்ட கோவில்கள், நீர்த்தேக்கங்கள் மற்றும் அரண்மனை எச்சங்களைக் கொண்டுள்ளது.",
+        "illustrativeExample": "கற்கள் இணையும் கோடுகளைக் கூர்ந்து பார்த்தால், பல துண்டுகளை ஒரே பாறையைப் போல நேர்த்தியாகப் பொருத்திய விந்தை புலப்படும்.",
+        "facts": [
+          "இத்தேரின் சக்கரங்கள் மரத் தேர் சக்கரங்களின் அலங்காரத்தைக் கருங்கல்லில் பிரதிபலிக்கின்றன.",
+          "அருகிலுள்ள மண்டபத்தில் தட்டினால் இசை எழுப்பும் 56 'இசைத் தூண்கள்' உள்ளன.",
+          "இந்தியாவின் ₹50 ரூபாய் தாளில் ஹம்பி கல் தேரின் படம் இடம்பெற்றுள்ளது."
+        ],
+        "photoCredit": "Photo by iMahesh • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "हम्पी का पत्थर रथ",
+        "subtitle": "विजयनगर, कर्नाटक • ग्रेनाइट रथ मंदिर",
+        "explanation": "विट्ठल मंदिर प्रांगण में स्थित हम्पी का पत्थर रथ वास्तव में गरुड़ को समर्पित एक मंदिर है, जिसे उत्सव रथ के रूप में ग्रेनाइट से तराशा गया है।",
+        "culturalConnection": "यहाँ के संगीतमय स्तंभ और प्राचीन बाज़ार मार्ग दर्शाते हैं कि विजयनगर किस प्रकार व्यापारियों, कलाकारों और तीर्थयात्रियों का समृद्ध सांस्कृतिक केंद्र था।",
+        "historicalImportance": "यूनेस्को विश्व धरोहर हम्पी में 1,600 से अधिक ऐतिहासिक स्मारक हैं, जो मध्यकालीन भारत के सबसे बड़े नगर नियोजन और कला को दर्शाते हैं।",
+        "illustrativeExample": "रथ के जोड़ों को ध्यान से देखें: इसे अलग-अलग पत्थरों से जोड़कर इस तरह बनाया गया है कि यह एक ही चट्टान से कटा हुआ प्रतीत होता है।",
+        "facts": [
+          "इसके पहिए लकड़ी के रथ पहियों की नक्काशी से प्रेरित होकर ग्रेनाइट में बने हैं।",
+          "पास के मंडप में 56 संगीतमय स्तंभ हैं जिनसे थपथपाने पर स्वर निकलते हैं।",
+          "हम्पी का पत्थर रथ भारत के ₹50 के नोट पर अंकित है।"
+        ],
+        "photoCredit": "Photo by iMahesh • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "konark",
+    "category": "temple",
+    "era": "Eastern Ganga Dynasty (13th c.)",
+    "region": "East",
+    "state": "Odisha",
+    "latitude": 19.8876,
+    "longitude": 86.0945,
+    "yearLabel": "1250 CE",
+    "assetImage": "assets/images/heritage/konark.jpg",
+    "localized": {
+      "en": {
+        "title": "Konark Sun Temple",
+        "subtitle": "Puri, Odisha • Colossal chariot of Surya",
+        "explanation": "Built by King Narasimhadeva I, the temple is conceived as the cosmic chariot of the Sun God Surya, pulled by seven horses on twelve pairs of intricately carved sandstone wheels.",
+        "culturalConnection": "Its sculptures preserve ancient Odissi dance poses, coastal maritime heritage, and seasonal festivals celebrating sunlight and agriculture along the Bay of Bengal.",
+        "historicalImportance": "A UNESCO World Heritage monument showcasing Kalinga architectural mastery, astronomical sundial engineering, and monumental stone sculpture.",
+        "illustrativeExample": "Inspect a carved wheel axle: the spokes and beaded medallions actually function as an accurate sundial measuring time from shadow angles.",
+        "facts": [
+          "Twenty-four wheels represent the hours of the day, and seven horses symbolize the days of the week.",
+          "The temple was once called the 'Black Pagoda' by early European sailors navigating the coast.",
+          "Its alignment greets the first rays of sunrise straight across the main hall."
+        ],
+        "photoCredit": "Photo by Subham9423 • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "கோனார்க் சூரியக் கோவில்",
+        "subtitle": "பூரி, ஒடிசா • சூரியக் கடவுளின் பிரம்மாண்டத் தேர்",
+        "explanation": "அரசர் நரசிம்மதேவரால் கட்டப்பட்ட இக்கோவில், ஏழு குதிரைகள் இழுக்கும் 24 அலங்காரச் சக்கரங்கள் கொண்ட சூரியக் கடவுளின் தேராகக் கற்பனை செய்யப்பட்டுள்ளது.",
+        "culturalConnection": "ஒடிசி நடன அசைவுகள், கடல்சார் வணிக மரபு மற்றும் அறுவடைத் திருவிழாக்களை இதன் சிற்பங்கள் அழகாகப் பதிவு செய்கின்றன.",
+        "historicalImportance": "யுனெஸ்கோ பாரம்பரியத் தளமான கோனார்க், கலிங்கக் கட்டிடக்கலை மற்றும் வானியல் சூரியக் கடிகார அறிவியலின் சான்றாகும்.",
+        "illustrativeExample": "தேரின் சக்கர நிழலைக் கவனித்தால், அதன் ஆரக்கால்கள் துல்லியமான சூரியக் கடிகாரமாகச் செயல்படுவதைப் புரிந்து கொள்ளலாம்.",
+        "facts": [
+          "24 சக்கரங்கள் ஒரு நாளின் 24 மணிநேரத்தையும் 7 குதிரைகள் வாரத்தின் 7 நாட்களையும் குறிக்கின்றன.",
+          "பழைய கடலோடிகள் இதை 'கருப்புப் பகோடா' என்று அழைத்தனர்.",
+          "காலை முதல் சூரியக் கதிர்கள் நேராக மண்டபத்திற்குள் விழும்படி அமைக்கப்பட்டுள்ளது."
+        ],
+        "photoCredit": "Photo by Subham9423 • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "कोणार्क सूर्य मंदिर",
+        "subtitle": "पुरी, ओडिशा • सूर्य देव का विशाल पत्थर रथ",
+        "explanation": "राजा नरसिंहदेव प्रथम द्वारा निर्मित यह मंदिर सात घोड़ों और बारह जोड़ी नक्काशीदार पहियों वाले सूर्य देव के ब्रह्मांडीय रथ के रूप में बनाया गया है।",
+        "culturalConnection": "यहाँ की मूर्तियाँ ओडिसी नृत्य की मुद्राओं, समुद्री व्यापार परंपराओं और तटीय उत्सवों को सजीव रूप में सहेजे हुए हैं।",
+        "historicalImportance": "यूनेस्को धरोहर कोणार्क मंदिर कलिंग वास्तुकला और खगोलीय धूपघड़ी इंजीनियरिंग का अद्वितीय उदाहरण है।",
+        "illustrativeExample": "किसी भी पहिये के मध्य अक्ष को देखें: उसकी तीलियों पर पड़ती छाया से समय का सटीक अनुमान लगाया जा सकता है।",
+        "facts": [
+          "24 पहिये दिन के 24 घंटों और 7 घोड़े सप्ताह के 7 दिनों का प्रतीक हैं।",
+          "प्रारंभिक नाविक इसे 'ब्लैक पगोडा' कहकर बुलाते थे।",
+          "मंदिर का मुख पूर्व दिशा में है ताकि सूर्योदय की पहली किरण भीतर पड़े।"
+        ],
+        "photoCredit": "Photo by Subham9423 • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "ellora",
+    "category": "temple",
+    "era": "Rashtrakuta Dynasty (8th c. CE)",
+    "region": "West",
+    "state": "Maharashtra",
+    "latitude": 20.0268,
+    "longitude": 75.179,
+    "yearLabel": "8th c. CE",
+    "assetImage": "assets/images/heritage/ellora.jpg",
+    "localized": {
+      "en": {
+        "title": "Kailasa Temple, Ellora",
+        "subtitle": "Chhatrapati Sambhajinagar, Maharashtra • Monolithic wonder",
+        "explanation": "Carved top-down out of a single basalt cliff face at Ellora Caves, the Kailasa Temple required zero added stones—artisans removed the mountain to reveal the temple inside.",
+        "culturalConnection": "Ellora's 34 caves stand side by side across Buddhist, Hindu, and Jain traditions, preserving India's historic spirit of shared artistry and religious harmony.",
+        "historicalImportance": "Considered one of the world's largest rock-cut monolithic structures, it demonstrates extraordinary geometric planning because a single carving mistake could not be undone.",
+        "illustrativeExample": "Notice the surrounding cliff wall: standing beside the recessed courtyard lets you grasp how deep artisans excavated straight down into solid volcanic rock.",
+        "facts": [
+          "An estimated 200,000+ tons of basalt rock were chiselled away by hand.",
+          "Ellora hosts 12 Buddhist, 17 Hindu, and 5 Jain caves carved along the same escarpment.",
+          "Carving started from the roof peak and progressed downward to the courtyard floor."
+        ],
+        "photoCredit": "Photo by Wikimedia Commons contributor • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "எல்லோரா கைலாசநாதர் கோவில்",
+        "subtitle": "மகாராஷ்டிரா • ஒரே பாறையில் செதுக்கப்பட்ட அதிசயம்",
+        "explanation": "கற்களை அடுக்கிக் கட்டாமல், ஒரே எரிமலைப் பாறையை மேலிருந்து கீழாகக் குடைந்து செதுக்கப்பட்ட உலகின் மிகப்பெரிய ஒற்றைக்கல் கோவில் இதுவாகும்.",
+        "culturalConnection": "பௌத்தம், இந்து, சமணம் ஆகிய மூன்று மரபுகளையும் சேர்ந்த 34 குகைகள் அருகருகே இருப்பது இந்தியாவின் பண்பாட்டு ஒற்றுமையைக் காட்டுகிறது.",
+        "historicalImportance": "ஒரே ஒரு தவறான உளி அடியும் மாற்ற முடியாத நிலையில், துல்லியமான வடிவியல் திட்டமிடலால் உருவான சிற்பக் கலை அதிசயம்.",
+        "illustrativeExample": "முற்றத்தைச் சுற்றியுள்ள உயர்ந்த பாறைச் சுவர்களைப் பார்த்தால், எவ்வளவு ஆழத்திற்குக் குடைந்துள்ளனர் என்பது வியப்பாக இருக்கும்.",
+        "facts": [
+          "சுமார் 2,00,000 டன்னுக்கும் அதிகமான பாறை கைகளால் செதுக்கி அகற்றப்பட்டது.",
+          "12 பௌத்த, 17 இந்து மற்றும் 5 சமணக் குகைகள் ஒரே தொடரில் உள்ளன.",
+          "கூரையின் உச்சியிலிருந்து தொடங்கி அடித்தளம் வரை கீழ்நோக்கிச் செதுக்கப்பட்டது."
+        ],
+        "photoCredit": "Photo by Wikimedia Commons contributor • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "कैलाश मंदिर, एलोरा",
+        "subtitle": "महाराष्ट्र • एक ही चट्टान से तराशा गया मंदिर",
+        "explanation": "पत्थर जोड़कर नहीं बल्कि एक विशाल बेसाल्ट पहाड़ी को ऊपर से नीचे की ओर काटकर बनाया गया कैलाश मंदिर दुनिया की सबसे बड़ी एकाश्म संरचनाओं में से एक है।",
+        "culturalConnection": "एलोरा की 34 गुफाएँ बौद्ध, हिंदू और जैन परंपराओं के सह-अस्तित्व तथा साझा भारतीय कला परंपरा को दर्शाती हैं।",
+        "historicalImportance": "चट्टान काटते समय एक भी गलती सुधारना संभव नहीं था, इसलिए यह मंदिर असाधारण ज्यामितीय नियोजन का प्रमाण है।",
+        "illustrativeExample": "प्रांगण के चारों ओर की खड़ी चट्टान दीवारों को देखें, इससे अंदाज़ा लगता है कि कारीगरों ने कितनी गहराई तक पहाड़ को तराशा था।",
+        "facts": [
+          "अनुमानतः 2 लाख टन से अधिक बेसाल्ट चट्टान को हाथ से छीनी-हथौड़ी से हटाया गया।",
+          "यहाँ 12 बौद्ध, 17 हिंदू और 5 जैन गुफाएँ एक साथ स्थित हैं।",
+          "इसकी नक्काशी शिखर से प्रारंभ होकर नीचे आंगन तक पूरी की गई।"
+        ],
+        "photoCredit": "Photo by Wikimedia Commons contributor • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "hawa_mahal",
+    "category": "architecture",
+    "era": "Rajput Era (1799 CE)",
+    "region": "West",
+    "state": "Rajasthan",
+    "latitude": 26.9239,
+    "longitude": 75.8267,
+    "yearLabel": "1799 CE",
+    "assetImage": "assets/images/heritage/hawa_mahal.jpg",
+    "localized": {
+      "en": {
+        "title": "Hawa Mahal",
+        "subtitle": "Jaipur, Rajasthan • Palace of the Winds",
+        "explanation": "Designed by Lal Chand Ustad in red and pink sandstone, Hawa Mahal rises five storeys high with 953 delicately latticed windows (jharokhas) resembling the crown of Lord Krishna.",
+        "culturalConnection": "The honeycomb facade allowed royal women to watch Jaipur's bustling street processions and festivals while staying cool in the desert heat and observing traditional privacy.",
+        "historicalImportance": "A brilliant example of passive Rajasthani climate architecture: narrow air channels leverage the Venturi effect to keep interiors naturally breezy even during scorching summers.",
+        "illustrativeExample": "Spot the colored glass panes in the upper arches: morning sunlight paints the inner chambers in soft amber, rose, and teal reflections.",
+        "facts": [
+          "Its facade has no ground-level front entrance—visitors enter from a courtyard behind.",
+          "The curved latticework cools rushing wind naturally without electricity.",
+          "It holds the distinction of being one of the tallest buildings in the world without a deep foundation."
+        ],
+        "photoCredit": "Photo by Chainwit. • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "ஹவா மஹால் (காற்று மாளிகை)",
+        "subtitle": "ஜெய்ப்பூர், ராஜஸ்தான் • இளஞ்சிவப்பு மணற்கல் அரண்மனை",
+        "explanation": "லால் சந்த் உஸ்தாத் என்பவரால் வடிவமைக்கப்பட்ட இந்த 5 அடுக்கு மாளிகையில், 953 நுணுக்கமான சாளரங்கள் (ஜரோகாக்கள்) தேன்கூடு போல அமைந்துள்ளன.",
+        "culturalConnection": "அரண்மனைப் பெண்கள் வெயில் கொடுமையின்றி, ஜெய்ப்பூர் வீதித் திருவிழாக்களையும் ஊர்வலங்களையும் ரசிக்க இச்சாளரங்கள் உதவின.",
+        "historicalImportance": "மின்சாரமின்றி இயற்கைக் காற்றை குளிர்விக்கும் ராஜஸ்தானி பாரம்பரியக் கட்டிடக்கலைக்கு மிகச்சிறந்த எடுத்துக்காட்டு.",
+        "illustrativeExample": "மேல் வளைவுகளில் உள்ள வண்ணக் கண்ணாடிகளில் காலை ஒளி பட்டு உள்ளறைகளில் அழகிய நிழற்படங்கள் தோன்றும்.",
+        "facts": [
+          "முன்பக்கத்திலிருந்து நுழைவாயில் இல்லை; பின்புற முற்றம் வழியாகவே உள்ளே செல்ல வேண்டும்.",
+          "வெப்பப் பாலைவனக் காற்றை இயற்கையாகக் குளிர்விக்கும் வென்சுரி அமைப்பைக் கொண்டது.",
+          "ஆழமான அஸ்திவாரம் இல்லாமல் கட்டப்பட்ட உயரமான மாளிகைகளில் ஒன்றாகும்."
+        ],
+        "photoCredit": "Photo by Chainwit. • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "हवा महल",
+        "subtitle": "जयपुर, राजस्थान • लाल और गुलाबी बलुआ पत्थर महल",
+        "explanation": "लाल चंद उस्ताद द्वारा निर्मित पाँच मंज़िला हवा महल में 953 झरोखे हैं, जिनकी मधुमक्खी के छत्ते जैसी रचना श्रीकृष्ण के मुकुट के समान दिखती है।",
+        "culturalConnection": "इन झरोखों से राजपरिवार की महिलाएँ तपती गर्मी में भी ठंडी हवा का आनंद लेते हुए जयपुर के उत्सवों और झांकियों को देख सकती थीं।",
+        "historicalImportance": "यह राजस्थान की पारंपरिक जलवायु-अनुकूल वास्तुकला का उदाहरण है, जहाँ बिना बिजली के प्राकृतिक हवा महल को ठंडा रखती है।",
+        "illustrativeExample": "ऊपरी झरोखों के रंगीन शीशों पर सुबह की रोशनी पड़ते ही भीतर के कक्ष इंद्रधनुषी रंगों से जगमगा उठते हैं।",
+        "facts": [
+          "इसका मुख्य प्रवेश द्वार सामने की सड़क पर नहीं बल्कि पीछे के प्रांगण से है।",
+          "संकीर्ण जालियों से गुज़रती हवा वेंचुरी प्रभाव से अपने आप ठंडी हो जाती है।",
+          "यह बिना गहरी नींव के खड़ी विश्व की सबसे ऊँची इमारतों में से एक है।"
+        ],
+        "photoCredit": "Photo by Chainwit. • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "khajuraho",
+    "category": "temple",
+    "era": "Chandela Dynasty (950–1050 CE)",
+    "region": "Central",
+    "state": "Madhya Pradesh",
+    "latitude": 24.8318,
+    "longitude": 79.9199,
+    "yearLabel": "1000 CE",
+    "assetImage": "assets/images/heritage/khajuraho.jpg",
+    "localized": {
+      "en": {
+        "title": "Khajuraho Temples",
+        "subtitle": "Chhatarpur, Madhya Pradesh • Rising sandstone spires",
+        "explanation": "Built under the Chandela rulers, the Khajuraho group of Hindu and Jain temples celebrates Nagara architecture through soaring layered spires (shikharas) echoing mountain peaks.",
+        "culturalConnection": "Thousands of sculptures depict everyday medieval life—musicians, dancers, pottery makers, mothers, and cosmic harmony—capturing India's celebration of human expression.",
+        "historicalImportance": "Of 85 original sandstone temples, around 25 survive as a UNESCO site admired worldwide for sculptural fluidity and seamless integration of structure and ornament.",
+        "illustrativeExample": "View Kandariya Mahadeva from the south lawn: the progressively taller roofs lead your eye straight up like climbing the Himalayas.",
+        "facts": [
+          "Blocks were carefully mortise-and-tenon fitted without cement mortar.",
+          "The temples represent both Hindu and Jain artistic heritage built in the same period.",
+          "Early morning and late afternoon sunlight brings deep three-dimensional relief to every frieze."
+        ],
+        "photoCredit": "Photo by WarmaFiesta • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "கஜுராஹோ கோவில்கள்",
+        "subtitle": "மத்தியப் பிரதேசம் • உயர்ந்து நிற்கும் நாகரக் கோபுரங்கள்",
+        "explanation": "சந்தேல மன்னர்களால் கட்டப்பட்ட கஜுராஹோ இந்து மற்றும் சமணக் கோவில்கள், மலைச்சிகரங்களைப் போல அடுக்கடுக்காக உயரும் நாகரக் கட்டிடக்கலைக்குச் சான்றாகும்.",
+        "culturalConnection": "இசைக்கலைஞர்கள், நடனமாடுபவர்கள் மற்றும் அன்றாட வாழ்க்கை நிகழ்வுகளைச் சித்தரிக்கும் சிற்பங்கள் பண்டைய சமூகத்தின் கலை ஈடுபாட்டை வெளிப்படுத்துகின்றன.",
+        "historicalImportance": "பண்டைய 85 கோவில்களில் சுமார் 25 கோவில்கள் இன்று யுனெஸ்கோ பாரம்பரியப் பொக்கிஷமாகப் பாதுகாக்கப்படுகின்றன.",
+        "illustrativeExample": "தெற்குப் புல்வெளியிலிருந்து கந்தரிய மகாதேவர் கோவிலைப் பார்த்தால், சிகரங்கள் இமயமலை போல வானை நோக்கி உயர்வதைக் காணலாம்.",
+        "facts": [
+          "சுண்ணாம்புக் கலவையின்றி கற்கள் துல்லியமான பூட்டு முறையில் இணைக்கப்பட்டுள்ளன.",
+          "இந்து மற்றும் சமண மரபுகள் ஒரே காலக்கட்டத்தில் இங்குத் தழைத்தன.",
+          "காலை, மாலை வெயிலில் சிற்பங்கள் ஆழமான முப்பரிமாண அழகுடன் தோன்றும்."
+        ],
+        "photoCredit": "Photo by WarmaFiesta • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "खजुराहो मंदिर",
+        "subtitle": "छतरपुर, मध्य प्रदेश • शिखरबद्ध बलुआ पत्थर मंदिर",
+        "explanation": "चंदेल शासकों द्वारा निर्मित खजुराहो के हिंदू और जैन मंदिर अपनी पर्वत शिखरों जैसी ऊँची नागर शैली की वास्तुकला के लिए विश्वविख्यात हैं।",
+        "culturalConnection": "हज़ारों मूर्तियाँ संगीतकारों, नर्तकों, कारीगरों और दैनिक जीवन के प्रसंगों को दर्शाती हैं जो भारतीय कला की जीवंतता का परिचय देती हैं।",
+        "historicalImportance": "मूल 85 मंदिरों में से लगभग 25 आज यूनेस्को विश्व धरोहर के रूप में संरक्षित हैं।",
+        "illustrativeExample": "दक्षिण लॉन से कंदरिया महादेव मंदिर को देखें: क्रमशः ऊँचे होते शिखर हिमालय की चोटियों जैसा दृश्य बनाते हैं।",
+        "facts": [
+          "पत्थरों को बिना सीमेंट के आपस में खाँचे बनाकर जोड़ा गया है।",
+          "एक ही कालखंड में हिंदू और जैन दोनों परंपराओं के मंदिर यहाँ बनाए गए।",
+          "सुबह और शाम की धूप हर मूर्ति को अद्भुत त्रि-आयामी उभार देती है।"
+        ],
+        "photoCredit": "Photo by WarmaFiesta • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "sanchi_stupa",
+    "category": "monument",
+    "era": "Mauryan Era (3rd c. BCE)",
+    "region": "Central",
+    "state": "Madhya Pradesh",
+    "latitude": 23.4793,
+    "longitude": 77.7396,
+    "yearLabel": "3rd c. BCE",
+    "assetImage": "assets/images/heritage/sanchi_stupa.jpg",
+    "localized": {
+      "en": {
+        "title": "Great Stupa at Sanchi",
+        "subtitle": "Raisen, Madhya Pradesh • Ancient Buddhist sanctuary",
+        "explanation": "Originally commissioned by Emperor Ashoka in the 3rd century BCE, the Great Stupa is one of the oldest surviving stone structures in India, enshrining Buddhist relics beneath its serene dome.",
+        "culturalConnection": "Its four carved torana gateways tell Jataka folktales through lotus blossoms, elephants, and peaceful processions without portraying the Buddha in human form.",
+        "historicalImportance": "Sanchi represents the birthplace of classical Indian monumental sculpture and Ashoka's message of compassion, dharma, and public learning.",
+        "illustrativeExample": "Walk clockwise around the outer path and inspect the gateway crossbars: early artists carved stories like comic-strip panels so pilgrims of every language could understand.",
+        "facts": [
+          "The four gateways face the cardinal directions representing peace spreading everywhere.",
+          "It stayed remarkably well-preserved for centuries tucked away on a quiet hilltop.",
+          "The Lion Capital inspired from Ashokan pillars became India's national emblem."
+        ],
+        "photoCredit": "Photo by https://www.flickr.com/photos/chromatic_aberration/ • Wikimedia Commons (CC BY-SA 2.0)"
+      },
+      "ta": {
+        "title": "சாஞ்சி பெருந்தூபி",
+        "subtitle": "மத்தியப் பிரதேசம் • பண்டைய பௌத்தக் கலைச் சின்னம்",
+        "explanation": "கி.மு. 3-ஆம் நூற்றாண்டில் பேரரசர் அசோகரால் தொடங்கப்பட்ட சாஞ்சி தூபி, இந்தியாவில் இன்றும் நிலைத்துள்ள மிகப் பழமையான கற்சட்டக் கட்டிடங்களில் ஒன்றாகும்.",
+        "culturalConnection": "நான்கு திசைகளிலும் உள்ள அலங்காரத் தோரண வாயில்கள், தாமரை, யானை மற்றும் ஜாதகக் கதைகள் மூலம் அன்பையும் அமைதியையும் கற்பிக்கின்றன.",
+        "historicalImportance": "பண்டைய இந்தியச் சிற்பக்கலையின் தொடக்கமாகவும் அசோகரின் தர்ம செய்தியின் அடையாளமாகவும் சாஞ்சி விளங்குகிறது.",
+        "illustrativeExample": "வாயில்களின் குறுக்குக் கற்றைகளைப் பார்த்தால், எந்த மொழி பேசினாலும் புரியும் வகையில் கதைகள் சித்தரிக்கப்பட்டுள்ளதைக் காணலாம்.",
+        "facts": [
+          "நான்கு வாயில்களும் அனைத்துத் திசைகளிலும் அமைதி பரவுவதைக் குறிக்கின்றன.",
+          "குன்றின் மீது அமைந்திருந்ததால் பல நூற்றாண்டுகள் பாதுகாப்பாகத் திகழ்ந்தது.",
+          "அசோகத் தூணின் சிங்க முத்திரை இந்தியாவின் தேசியச் சின்னமானது."
+        ],
+        "photoCredit": "Photo by https://www.flickr.com/photos/chromatic_aberration/ • Wikimedia Commons (CC BY-SA 2.0)"
+      },
+      "hi": {
+        "title": "सांची का महान स्तूप",
+        "subtitle": "रायसेन, मध्य प्रदेश • प्राचीन बौद्ध धरोहर",
+        "explanation": "तीसरी शताब्दी ईसा पूर्व में सम्राट अशोक द्वारा निर्मित सांची का महान स्तूप भारत के सबसे पुराने सुरक्षित पत्थर के स्मारकों में से एक है।",
+        "culturalConnection": "इसके चार नक्काशीदार तोरण द्वार कमल, हाथियों और जातक कथाओं के माध्यम से करुणा और शांति की शिक्षा देते हैं।",
+        "historicalImportance": "सांची शास्त्रीय भारतीय मूर्तिकला के विकास और सम्राट अशोक के धम्म संदेश का जीवंत प्रमाण है।",
+        "illustrativeExample": "तोरण द्वारों की पट्टिकाओं को ध्यान से पढ़ें: कलाकारों ने दृश्य कहानियाँ इस प्रकार गढ़ी थीं कि हर यात्री बिना भाषा बाधा के सीख सके।",
+        "facts": [
+          "चारों दिशाओं के द्वार विश्वभर में शांति प्रसार के प्रतीक हैं।",
+          "शांत पहाड़ी पर स्थित होने के कारण यह शताब्दियों तक सुरक्षित रहा।",
+          "अशोक स्तंभ की सिंह आकृति आज भारत का राष्ट्रीय चिह्न है।"
+        ],
+        "photoCredit": "Photo by https://www.flickr.com/photos/chromatic_aberration/ • Wikimedia Commons (CC BY-SA 2.0)"
+      }
+    }
+  },
+  {
+    "id": "meenakshi",
+    "category": "temple",
+    "era": "Nayak Reconstruction (16th–17th c.)",
+    "region": "South",
+    "state": "Tamil Nadu",
+    "latitude": 9.9195,
+    "longitude": 78.1193,
+    "yearLabel": "17th c. CE",
+    "assetImage": "assets/images/heritage/meenakshi.jpg",
+    "localized": {
+      "en": {
+        "title": "Meenakshi Amman Temple",
+        "subtitle": "Madurai, Tamil Nadu • Painted gopuram skyline",
+        "explanation": "Anchoring the historic lotus-shaped city plan of Madurai, the Meenakshi Amman Temple dazzles visitors with 14 soaring gateways covered in vibrant stucco sculptures.",
+        "culturalConnection": "Daily rituals, Tamil Sangam poetry legends, the Chithirai festival, and busy flower markets keep the temple woven tightly into Madurai's living urban culture.",
+        "historicalImportance": "A landmark of Dravidian urban architecture illustrating how sacred precincts historically served as schools, markets, civic halls, and cultural stages.",
+        "illustrativeExample": "Frame your view across the Golden Lotus Tank at twilight: the vivid pigments of the south gopuram glow warmly against deep blue skies.",
+        "facts": [
+          "More than 33,000 sculptures adorn its towering gateways and pillared halls.",
+          "The famous Thousand Pillar Hall contains finely carved granite sculptures and a museum.",
+          "Its geometric streets radiate outward around the temple like concentric squares."
+        ],
+        "photoCredit": "Photo by DCSJ • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "மதுரை மீனாட்சி அம்மன் கோவில்",
+        "subtitle": "மதுரை, தமிழ்நாடு • வண்ணமயமான கோபுர நகரம்",
+        "explanation": "தாமரை வடிவ மதுரை நகரமைப்பின் மையமாக விளங்கும் இக்கோவில், 14 உயரமான வண்ணமயமான கோபுரங்களால் உலகப் புகழ் பெற்றது.",
+        "culturalConnection": "தமிழ்ச் சங்க மரபுகள், சித்திரைத் திருவிழா மற்றும் மலர்ச் சந்தைகள் இக்கோவிலை மதுரை மக்களின் அன்றாட வாழ்வோடு இணைக்கின்றன.",
+        "historicalImportance": "ஆன்மிகத் தலமாக மட்டுமின்றி கல்வி, கலை, வர்த்தகம் மற்றும் சமூகக் கூடமாகத் திகழ்ந்த திராவிட நகரமைப்பின் சிறந்த சான்று.",
+        "illustrativeExample": "பொற்றாமரைக் குளத்தின் கரையில் மாலை வேளையில் பார்த்தால், தெற்குக் கோபுரத்தின் வண்ணங்கள் நீரில் அழகாகப் பிரதிபலிக்கும்.",
+        "facts": [
+          "கோபுரங்களிலும் மண்டபங்களிலும் 33,000-க்கும் மேற்பட்ட சிற்பங்கள் உள்ளன.",
+          "புகழ்பெற்ற ஆயிரங்கால் மண்டபத்தில் அரிய சிற்பக்கலை அருங்காட்சியகம் அமைந்துள்ளது.",
+          "மதுரையின் தெருக்கள் கோவிலைச் சுற்றிச் சதுர வளையங்களாக அமைந்துள்ளன."
+        ],
+        "photoCredit": "Photo by DCSJ • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "मीनाक्षी अम्मन मंदिर",
+        "subtitle": "मदुरै, तमिलनाडु • रंगीन गोपुरम का शिखर",
+        "explanation": "कमल के आकार में बसे प्राचीन मदुरै नगर के केंद्र में स्थित यह मंदिर 14 विशाल रंगीन गोपुरम और हज़ारों मूर्तियों से सजा है।",
+        "culturalConnection": "तमिल संगम परंपराएँ, चिथिरई उत्सव और फूल बाज़ार इस मंदिर को मदुरै के दैनिक जनजीवन से जीवंत रूप में जोड़े रखते हैं।",
+        "historicalImportance": "यह द्रविड़ नगर नियोजन का अनूठा उदाहरण है, जहाँ मंदिर परिसर संस्कृति, शिक्षा और समुदाय का प्रमुख केंद्र रहा है।",
+        "illustrativeExample": "शाम के समय स्वर्ण कमल सरोवर के किनारे से दक्षिणी गोपुरम देखें: गहरे नीले आकाश के सामने उसके रंग खिल उठते हैं।",
+        "facts": [
+          "मंदिर के गोपुरम और मंडपों पर 33,000 से अधिक मूर्तियाँ बनी हैं।",
+          "प्रसिद्ध सहस्र स्तंभ मंडप अपनी बारीक ग्रेनाइट नक्काशी के लिए विख्यात है।",
+          "मदुरै की सड़कें मंदिर के चारों ओर संकेंद्रित वर्गों के रूप में बसी हैं।"
+        ],
+        "photoCredit": "Photo by DCSJ • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "majuli",
+    "category": "living_heritage",
+    "era": "Neo-Vaishnavite Heritage (16th c.–Present)",
+    "region": "Northeast",
+    "state": "Assam",
+    "latitude": 26.9532,
+    "longitude": 94.1669,
+    "yearLabel": "16th c. CE",
+    "assetImage": "assets/images/heritage/majuli.jpg",
+    "localized": {
+      "en": {
+        "title": "Majuli River Island",
+        "subtitle": "Assam, Northeast India • Living Satra monasteries",
+        "explanation": "Nestled in the vast Brahmaputra River, Majuli is India's cultural river island famed for its peaceful Neo-Vaishnavite monasteries (Satras) founded by saint-reformer Srimanta Sankardeva.",
+        "culturalConnection": "Communities keep centuries-old traditions alive through bamboo mask-making, Sattriya dance, folk music (Borgeet), and handloom weaving synced to the river's seasons.",
+        "historicalImportance": "Majuli preserves Assam's intangible heritage, ecological harmony, and living monastic libraries containing fragile handwritten sanchi-bark manuscripts.",
+        "illustrativeExample": "Watch local artisans shape masks from split bamboo and river clay—every character in traditional Bhaona drama carries a distinct cultural story.",
+        "facts": [
+          "Majuli is recognized as one of the largest inhabited river islands in the world.",
+          "Sattriya, nurtured in Majuli's Satras, is one of India's eight classical dance forms.",
+          "Seasonal floods shape island farming, boat transport, and community architecture."
+        ],
+        "photoCredit": "Photo by Dhrubazaan Photography • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "மாஜுலி ஆற்றுத் தீவு",
+        "subtitle": "அசாம், வடகிழக்கு இந்தியா • வாழும் சத்ரா மடங்கள்",
+        "explanation": "பிரம்மபுத்திரா ஆற்றின் நடுவில் அமைந்த மாஜுலி தீவு, 16-ஆம் நூற்றாண்டில் ஸ்ரீமந்த சங்கரதேவர் நிறுவிய சத்ரா மடங்களுக்கும் பண்பாட்டு மரபுகளுக்கும் புகழ்பெற்றது.",
+        "culturalConnection": "மூங்கில் முகமூடிச் சிற்பம், சத்ரியா நடனம், நாட்டுப்புற இசை மற்றும் கைத்தறி நெசவு போன்ற கலைகள் இங்குத் தலைமுறைகளாக வாழ்கின்றன.",
+        "historicalImportance": "அசாமின் உயிர்ப்புள்ள இலக்கிய, நடன மற்றும் சுற்றுச்சூழல் பண்பாட்டுப் பொக்கிஷமாக மாஜுலி திகழ்கிறது.",
+        "illustrativeExample": "உள்ளூர் கலைஞர்கள் மூங்கிலையும் களிமண்ணையும் கொண்டு நாடக முகமூடிகள் உருவாக்கும் முறை அரிய பண்பாட்டுக் காட்சியாகும்.",
+        "facts": [
+          "உலகின் மிகப்பெரிய ஆற்றுத் தீவுகளில் மாஜுலி முக்கியமானதாகக் கருதப்படுகிறது.",
+          "இந்தியாவின் 8 செவ்வியல் நடனங்களில் ஒன்றான 'சத்ரியா' இங்கு வளர்ந்தது.",
+          "நதியின் பருவ மாற்றங்களுக்கு ஏற்ப இங்குள்ள வாழ்க்கை முறை அமைந்துள்ளது."
+        ],
+        "photoCredit": "Photo by Dhrubazaan Photography • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "माजुली नदी द्वीप",
+        "subtitle": "असम, पूर्वोत्तर भारत • जीवंत सत्र परंपराएँ",
+        "explanation": "ब्रह्मपुत्र नदी में स्थित माजुली असम की सांस्कृतिक धरोहर है, जो संत-सुधारक श्रीमंत शंकरदेव द्वारा स्थापित वैष्णव सत्र मठों के लिए प्रसिद्ध है।",
+        "culturalConnection": "यहाँ के लोग बाँस और मिट्टी से मुखौटे बनाने, सत्रिया नृत्य, बोरगीत संगीत और पारंपरिक बुनाई की सदियों पुरानी कलाओं को जीवित रखे हुए हैं।",
+        "historicalImportance": "माजुली पूर्वोत्तर भारत की अमूर्त विरासत, पांडुलिपि संरक्षण और नदी-आधारित जीवनशैली का अनूठा उदाहरण है।",
+        "illustrativeExample": "पारंपरिक भाओना नाट्य के लिए स्थानीय कारीगरों द्वारा तैयार मुखौटे हर कहानी को जीवंत रूप में मंचित करते हैं।",
+        "facts": [
+          "माजुली विश्व के सबसे बड़े आबाद नदी द्वीपों में गिना जाता है।",
+          "यहाँ पनपा 'सत्रिया' भारत के आठ शास्त्रीय नृत्यों में शामिल है।",
+          "नदी के मौसमी उतार-चढ़ाव द्वीप की कृषि और नौका परिवहन को दिशा देते हैं।"
+        ],
+        "photoCredit": "Photo by Dhrubazaan Photography • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "red_fort",
+    "category": "architecture",
+    "era": "Mughal Era (1639–1648 CE)",
+    "region": "North",
+    "state": "Delhi",
+    "latitude": 28.6562,
+    "longitude": 77.241,
+    "yearLabel": "1648 CE",
+    "assetImage": "assets/images/heritage/red_fort.jpg",
+    "localized": {
+      "en": {
+        "title": "Red Fort (Lal Qila)",
+        "subtitle": "Old Delhi • Historic royal citadel",
+        "explanation": "Built in massive red sandstone by Emperor Shah Jahan as the palace fort of Shahjahanabad, the Red Fort fuses Persian, Timurid, and Indian craftsmanship.",
+        "culturalConnection": "Each Independence Day, the national flag rises above its Lahori Gate, turning the historic fort into a living emblem of India's modern democracy and shared identity.",
+        "historicalImportance": "A UNESCO World Heritage monument whose halls—Diwan-i-Aam and Diwan-i-Khas—hosted centuries of imperial courts, poetry gatherings, and pivotal historical moments.",
+        "illustrativeExample": "Compare the sturdy defensive sandstone outer wall with the delicate floral white marble pavilions tucked inside.",
+        "facts": [
+          "Its outer perimeter wall stretches over 2.4 kilometres in length.",
+          "The fort originally stood right beside the flowing Yamuna River.",
+          "The famous peacock-inspired artistry once graced the Hall of Private Audience."
+        ],
+        "photoCredit": "Photo by PerSona77 • Wikimedia Commons (CC BY-SA 3.0)"
+      },
+      "ta": {
+        "title": "செங்கோட்டை (லால் கிலா)",
+        "subtitle": "பழைய டெல்லி • வரலாற்றுச் சிறப்புமிக்க கோட்டை",
+        "explanation": "பேரரசர் ஷாஜகானால் சிவப்பு மணற்கற்களால் கட்டப்பட்ட செங்கோட்டை, பாரசீக மற்றும் இந்தியக் கட்டிடக்கலை நுட்பங்களின் கலவையாகும்.",
+        "culturalConnection": "ஒவ்வொரு சுதந்திர தினத்தன்றும் லாகூரி வாயிலில் தேசியக் கொடி ஏற்றப்படுவது இதை இந்திய ஜனநாயகத்தின் உயிர்ப்புள்ள அடையாளமாக்குகிறது.",
+        "historicalImportance": "யுனெஸ்கோ பாரம்பரியத் தளமான இக்கோட்டை, பல நூற்றாண்டு கால ஆட்சி, இலக்கியம் மற்றும் வரலாற்று நிகழ்வுகளுக்குச் சாட்சியாக உள்ளது.",
+        "illustrativeExample": "வெளியே உள்ள வலிமையான சிவப்புக் கோட்டைச் சுவருக்கும், உள்ளே உள்ள மென்மையான வெள்ளைப் பளிங்கு மண்டபங்களுக்கும் உள்ள வேறுபாட்டைக் கவனியுங்கள்.",
+        "facts": [
+          "இக்கோட்டையின் வெளிப்புறச் சுவர் 2.4 கிலோமீட்டருக்கும் அதிக நீளம் கொண்டது.",
+          "பழைய காலத்தில் யமுனை நதி கோட்டையின் சுவரை ஒட்டிப் பாய்ந்தது.",
+          "திவான்-இ-காஸ் மண்டபம் நுட்பமான கலை வேலைப்பாடுகளுக்குப் புகழ்பெற்றது."
+        ],
+        "photoCredit": "Photo by PerSona77 • Wikimedia Commons (CC BY-SA 3.0)"
+      },
+      "hi": {
+        "title": "लाल क़िला",
+        "subtitle": "पुरानी दिल्ली • ऐतिहासिक शाही दुर्ग",
+        "explanation": "सम्राट शाहजहाँ द्वारा लाल बलुआ पत्थर से बनवाया गया लाल क़िला शाहजहाँनाबाद का भव्य महल दुर्ग है, जो फ़ारसी और भारतीय कला का संगम है।",
+        "culturalConnection": "हर स्वतंत्रता दिवस पर लाहौरी गेट पर तिरंगा फहराए जाने से यह ऐतिहासिक किला आधुनिक भारत के लोकतंत्र का जीवंत प्रतीक बन गया है।",
+        "historicalImportance": "यूनेस्को विश्व धरोहर लाल क़िले के दीवान-ए-आम और दीवान-ए-ख़ास शताब्दियों तक भारतीय इतिहास की प्रमुख घटनाओं के साक्षी रहे हैं।",
+        "illustrativeExample": "बाहरी मज़बूत लाल पत्थर की दीवार और भीतर के नाज़ुक सफेद संगमरमर मंडपों के सुंदर विरोधाभास पर ध्यान दें।",
+        "facts": [
+          "इसकी बाहरी सुरक्षा दीवार की लंबाई लगभग 2.4 किलोमीटर है।",
+          "प्रारंभ में यमुना नदी इस किले की दीवार के पास से बहती थी।",
+          "दीवान-ए-ख़ास अपनी उत्कृष्ट जड़ाई और वास्तुकला के लिए प्रसिद्ध है।"
+        ],
+        "photoCredit": "Photo by PerSona77 • Wikimedia Commons (CC BY-SA 3.0)"
+      }
+    }
+  },
+  {
+    "id": "mysore_palace",
+    "category": "architecture",
+    "era": "Wodeyar Dynasty (1897–1912 CE)",
+    "region": "South",
+    "state": "Karnataka",
+    "latitude": 12.3052,
+    "longitude": 76.6552,
+    "yearLabel": "1912 CE",
+    "assetImage": "assets/images/heritage/mysore_palace.jpg",
+    "localized": {
+      "en": {
+        "title": "Mysore Palace",
+        "subtitle": "Mysuru, Karnataka • Indo-Saracenic royal landmark",
+        "explanation": "Also known as Amba Vilas Palace, this grand three-storey grey granite structure topped with pink marble domes blends Hindu, Mughal, Rajput, and Gothic styles.",
+        "culturalConnection": "During the annual Mysuru Dasara festival, the palace glows with nearly 100,000 bulbs, uniting classical music concerts, folk processions, and civic pride.",
+        "historicalImportance": "It reflects the artistic patronage of the Wodeyar dynasty, known for supporting silk weaving, sandalwood carving, education, and public infrastructure.",
+        "illustrativeExample": "Look up at the stained-glass ceilings and carved rosewood doors: local craft guilds worked directly alongside architects to decorate every chamber.",
+        "facts": [
+          "Nearly 97,000 incandescent-style bulbs illuminate the facade on Sunday evenings and festivals.",
+          "It is one of India's most visited heritage landmarks every year.",
+          "Its ceremonial Durbar Hall preserves sweeping arches overlooking the palace courtyard."
+        ],
+        "photoCredit": "Photo by Wikimedia Commons contributor • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "மைசூர் அரண்மனை",
+        "subtitle": "மைசூர், கர்நாடகா • இந்தோ-சராசனிக் அரச மாளிகை",
+        "explanation": "அம்பா விலாஸ் அரண்மனை எனப்படும் இந்த மூன்று அடுக்கு மாளிகை, இந்து, முகலாய, ராஜபுத்திர மற்றும் கோதிக் பாணிகளின் அழகிய கலவையாகும்.",
+        "culturalConnection": "ஆண்டுதோறும் நடைபெறும் தசரா விழாவின்போது சுமார் 1,00,000 மின் விளக்குகளால் ஒளிர்ந்து, இசை மற்றும் நாட்டுப்புறக் கலைகளை ஒன்றிணைக்கிறது.",
+        "historicalImportance": "பட்டு நெசவு, சந்தனச் சிற்பம் மற்றும் கல்வியை வளர்த்த உடையார் வம்சத்தின் கலை ஆதரவை இது பிரதிபலிக்கிறது.",
+        "illustrativeExample": "வண்ணக் கண்ணாடி கூரைகளையும் செதுக்கப்பட்ட ஈட்டி மரக் கதவுகளையும் பார்த்தால் உள்ளூர் கைவினைஞர்களின் திறமை புலப்படும்.",
+        "facts": [
+          "ஞாயிற்றுக்கிழமை மாலைகளிலும் விழா நாட்களிலும் சுமார் 97,000 விளக்குகளால் ஒளிர்வது சிறப்பு.",
+          "இந்தியாவில் அதிகம் பார்வையிடப்படும் பாரம்பரியத் தளங்களில் ஒன்றாகும்.",
+          "இதன் தர்பார் மண்டபம் பரந்த முற்றத்தை நோக்கிய அழகிய வளைவுகளைக் கொண்டுள்ளது."
+        ],
+        "photoCredit": "Photo by Wikimedia Commons contributor • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "मैसूर महल",
+        "subtitle": "मैसूरु, कर्नाटक • इंडो-सारसेनिक राजभवन",
+        "explanation": "अंबा विलास महल के नाम से प्रसिद्ध यह तीन मंज़िला भवन हिंदू, मुग़ल, राजपूत और गोथिक वास्तुकला शैलियों का शानदार संगम है।",
+        "culturalConnection": "दशहरा उत्सव के दौरान यह महल लगभग एक लाख बल्बों की रोशनी से जगमगाकर शास्त्रीय संगीत और लोक परंपराओं का भव्य मंच बन जाता है।",
+        "historicalImportance": "यह वोडेयार राजवंश के कला प्रेम का प्रतीक है, जिन्होंने रेशम बुनाई, चंदन नक्काशी और शिक्षा को प्रोत्साहन दिया।",
+        "illustrativeExample": "महल की रंगीन काँच की छतों और नक्काशीदार लकड़ी के दरवाज़ों को देखें: हर कक्ष स्थानीय कारीगरों की अद्भुत कुशलता दर्शाता है।",
+        "facts": [
+          "रविवार शाम और उत्सवों पर लगभग 97,000 बल्ब महल को रोशन करते हैं।",
+          "यह भारत के सर्वाधिक देखे जाने वाले ऐतिहासिक स्मारकों में से एक है।",
+          "इसका भव्य दरबार हॉल आंगन की ओर खुलने वाले विशाल मेहराबों के लिए प्रसिद्ध है।"
+        ],
+        "photoCredit": "Photo by Wikimedia Commons contributor • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "petra",
+    "category": "monument",
+    "era": "Nabataean Kingdom (4th c. BCE–1st c. CE)",
+    "region": "Global",
+    "state": "Jordan",
+    "latitude": 30.3285,
+    "longitude": 35.4444,
+    "yearLabel": "1st c. CE",
+    "assetImage": "assets/images/heritage/petra.jpg",
+    "localized": {
+      "en": {
+        "title": "Petra (Al-Deir Monastery)",
+        "subtitle": "Ma’an Governorate, Jordan • Rose-city carved in sandstone",
+        "explanation": "Petra is an ancient Nabataean trading capital carved directly into dramatic rose-red sandstone cliffs of southern Jordan, connected by the narrow Siq canyon.",
+        "culturalConnection": "Its rock-cut tombs, colonnades, and hidden rainwater cisterns reveal how desert communities mastered water engineering and blended Hellenistic, Arabian, and Egyptian artistry.",
+        "historicalImportance": "A UNESCO World Heritage Site and one of the New Seven Wonders of the World, Petra thrived at the crossroads of incense and silk routes linking Arabia, India, and the Mediterranean.",
+        "illustrativeExample": "Observe Al-Deir (The Monastery) at late afternoon: sunlight catches the carved urn and columns, emphasizing the monumental human-scale doorway cut straight into the mountain.",
+        "facts": [
+          "More than 800 carved monuments, tombs, and staircases lie inside the ancient valley.",
+          "Its sophisticated stone channels captured rare desert flash floods for year-round supply.",
+          "Only a small fraction of Petra’s ancient urban quarters has been excavated."
+        ],
+        "photoCredit": "Photo by Azurfrog • Wikimedia Commons (CC BY-SA 3.0)"
+      },
+      "ta": {
+        "title": "பெட்ரா (அல்-தெய்ர் மடாலயம்)",
+        "subtitle": "ஜோர்டான் • மணற்கல்லில் செதுக்கப்பட்ட ரோஜா நகரம்",
+        "explanation": "தெற்கு ஜோர்டானின் இளஞ்சிவப்பு மணற்கல் பாறைகளில் நேரடியாகச் செதுக்கப்பட்ட பெட்ரா, பண்டைய நபாத்திய வணிகத் தலைநகரமாகத் திகழ்ந்தது.",
+        "culturalConnection": "பாறைக் குடைவுக் கட்டிடங்களும் மழைநீர் சேமிப்புத் தொட்டிகளும் பாலைவனச் சமூகங்களின் நீர் மேலாண்மை மற்றும் கலை ஒற்றுமையை வெளிப்படுத்துகின்றன.",
+        "historicalImportance": "யுனெஸ்கோ பாரம்பரியத் தளமான பெட்ரா, இந்தியா, அரேபியா மற்றும் மத்தியதரைக் கடல் வர்த்தகப் பாதைகளின் முக்கியச் சந்திப்பாக இருந்தது.",
+        "illustrativeExample": "அல்-தெய்ர் மடாலயத்தின் பிரம்மாண்டத் தூண்களைப் பாருங்கள்: கீழே நிற்கும் மனிதர்களின் அளவோடு ஒப்பிட்டால் அதன் உயரம் வியப்பூட்டும்.",
+        "facts": [
+          "பழைய பள்ளத்தாக்கில் 800-க்கும் மேற்பட்ட பாறை நினைவுச்சின்னங்கள் உள்ளன.",
+          "பாலைவன மழைநீரைச் சேமித்து ஆண்டு முழுவதும் பயன்படுத்தும் கால்வாய்களை அமைத்திருந்தனர்.",
+          "பெட்ராவின் பழைய நகரப் பகுதிகளில் பெரும் பகுதி இன்னும் அகழாய்வு செய்யப்படவில்லை."
+        ],
+        "photoCredit": "Photo by Azurfrog • Wikimedia Commons (CC BY-SA 3.0)"
+      },
+      "hi": {
+        "title": "पेट्रा (अल-देइर मठ)",
+        "subtitle": "जॉर्डन • गुलाबी बलुआ पत्थर में तराशा प्राचीन नगर",
+        "explanation": "दक्षिणी जॉर्डन की लाल-गुलाबी चट्टानों को सीधे काटकर बनाया गया पेट्रा प्राचीन नबातियन सभ्यता की भव्य व्यापारिक राजधानी था।",
+        "culturalConnection": "यहाँ की चट्टानी इमारतें और जल-संचयन प्रणालियाँ दर्शाती हैं कि रेगिस्तानी समुदायों ने जल संरक्षण और यूनानी-अरब कला का सुंदर संगम किया।",
+        "historicalImportance": "यूनेस्को विश्व धरोहर पेट्रा भारत, अरब और भूमध्यसागर को जोड़ने वाले प्राचीन मसाला और रेशम व्यापार मार्गों का प्रमुख केंद्र था।",
+        "illustrativeExample": "अल-देइर मठ के विशाल स्तंभों और प्रवेश द्वार को देखें: नीचे खड़े यात्रियों से इसकी भव्य ऊँचाई का तुरंत अनुमान लगता है।",
+        "facts": [
+          "इस प्राचीन घाटी में 800 से अधिक चट्टानों से तराशे स्मारक स्थित हैं।",
+          "नबातियन लोगों ने वर्षा जल को सालभर सहेजने की उन्नत नहरें बनाई थीं।",
+          "पेट्रा के प्राचीन शहर का अधिकांश हिस्सा आज भी खुदाई की प्रतीक्षा में है।"
+        ],
+        "photoCredit": "Photo by Azurfrog • Wikimedia Commons (CC BY-SA 3.0)"
+      }
+    }
+  },
+  {
+    "id": "angkor_wat",
+    "category": "temple",
+    "era": "Khmer Empire (12th c. CE)",
+    "region": "Global",
+    "state": "Cambodia",
+    "latitude": 13.4125,
+    "longitude": 103.867,
+    "yearLabel": "1150 CE",
+    "assetImage": "assets/images/heritage/angkor_wat.jpg",
+    "localized": {
+      "en": {
+        "title": "Angkor Wat",
+        "subtitle": "Siem Reap, Cambodia • World’s largest religious monument",
+        "explanation": "Built by Khmer King Suryavarman II in the early 12th century, Angkor Wat is a monumental sandstone temple complex surrounded by a vast rectangular moat symbolizing cosmic oceans.",
+        "culturalConnection": "Its endless carved bas-reliefs weave together the Ramayana, Mahabharata, and classical Khmer dance (Apsara), highlighting deep historic cultural ties between India and Southeast Asia.",
+        "historicalImportance": "Originally dedicated to Vishnu and later transformed into a Buddhist temple, it remains a living spiritual landmark and centerpiece of Cambodia’s national flag.",
+        "illustrativeExample": "Notice the five lotus-shaped towers rising symmetrically behind the reflecting pond—classic Angkor photography uses dawn water reflection to double the temple silhouette.",
+        "facts": [
+          "Its outer moat spans nearly 5 kilometres around the temple island.",
+          "Unlike most Angkor temples, Angkor Wat faces west toward the setting sun.",
+          "It spans more than 162 hectares, making it the largest religious monument on Earth."
+        ],
+        "photoCredit": "Photo by Bjørn Christian Tørrissen • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "அங்கோர் வாட்",
+        "subtitle": "சியம் ரீப், கம்போடியா • உலகின் மிகப்பெரிய கோவில் வளாகம்",
+        "explanation": "12-ஆம் நூற்றாண்டில் கெமர் மன்னர் இரண்டாம் சூரியவர்மனால் கட்டப்பட்ட அங்கோர் வாட், பரந்த அகழியால் சூழப்பட்ட பிரம்மாண்ட மணற்கல் கோவிலாகும்.",
+        "culturalConnection": "இராமாயணம், மகாபாரதம் மற்றும் அப்சரா நடனச் சிற்பங்கள் இந்தியா மற்றும் தென்கிழக்கு ஆசியாவின் ஆழமான பண்பாட்டுத் தொடர்பைப் பறைசாற்றுகின்றன.",
+        "historicalImportance": "முதலில் விஷ்ணுவுக்காகக் கட்டப்பட்டு பின்னர் பௌத்தத் தலமாகத் திகழும் இக்கோவில், கம்போடியாவின் தேசியக் கொடியிலும் இடம்பெற்றுள்ளது.",
+        "illustrativeExample": "குளத்தின் நீரில் ஐந்து தாமரை வடிவக் கோபுரங்களின் பிரதிபலிப்பு காலை வெயிலில் அற்புதமான சமச்சீர்க் காட்சியை உருவாக்கும்.",
+        "facts": [
+          "இக்கோவிலைச் சுற்றியுள்ள வெளிப்புற அகழி சுமார் 5 கி.மீ. நீளமுடையது.",
+          "பெரும்பாலான கோவில்கள் போலின்றி இது மேற்கு திசையை நோக்கி அமைந்துள்ளது.",
+          "162 ஹெக்டேருக்கும் அதிகமான பரப்பளவில் அமைந்துள்ள உலகின் மிகப்பெரிய வழிபாட்டு வளாகம்."
+        ],
+        "photoCredit": "Photo by Bjørn Christian Tørrissen • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "अंगकोर वाट",
+        "subtitle": "सिएम रीप, कंबोडिया • विश्व का सबसे बड़ा धार्मिक स्मारक",
+        "explanation": "12वीं शताब्दी में खमेर राजा सूर्यवर्मन द्वितीय द्वारा निर्मित अंगकोर वाट एक विशाल खाई से घिरा बलुआ पत्थर का भव्य मंदिर परिसर है।",
+        "culturalConnection": "यहाँ की दीवारों पर उकेरी रामायण, महाभारत और अप्सरा नृत्य की कथाएँ भारत और दक्षिण-पूर्व एशिया के गहरे सांस्कृतिक संबंधों को दर्शाती हैं।",
+        "historicalImportance": "मूलतः भगवान विष्णु को समर्पित और बाद में बौद्ध स्थल बना यह मंदिर कंबोडिया के राष्ट्रीय ध्वज पर भी अंकित है।",
+        "illustrativeExample": "सुबह के समय जल कुंड के सामने खड़े हों: पाँच कमलनुमा शिखरों की परछाई पानी में दोहरी सममिति रचती है।",
+        "facts": [
+          "मंदिर के चारों ओर बनी खाई लगभग 5 किलोमीटर लंबी है।",
+          "अधिकांश मंदिरों के विपरीत अंगकोर वाट पश्चिम दिशा की ओर उन्मुख है।",
+          "162 हेक्टेयर से अधिक में फैला यह विश्व का सबसे बड़ा धार्मिक स्मारक है।"
+        ],
+        "photoCredit": "Photo by Bjørn Christian Tørrissen • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "colosseum",
+    "category": "monument",
+    "era": "Roman Empire (70–80 CE)",
+    "region": "Global",
+    "state": "Rome, Italy",
+    "latitude": 41.8902,
+    "longitude": 12.4922,
+    "yearLabel": "80 CE",
+    "assetImage": "assets/images/heritage/colosseum.jpg",
+    "localized": {
+      "en": {
+        "title": "The Colosseum",
+        "subtitle": "Rome, Italy • Iconic Roman stone amphitheatre",
+        "explanation": "Built under the Flavian emperors of Rome, the oval Colosseum hosted up to 50,000 spectators across four tiered arches using innovative Roman concrete and travertine stone.",
+        "culturalConnection": "Its numbered entrance arches (vomitoria) directly inspired the layout and crowd-flow design of modern cricket and football stadiums around the globe.",
+        "historicalImportance": "The largest ancient amphitheatre ever built, it preserves invaluable evidence of Roman civic engineering, urban entertainment, and classical architectural orders.",
+        "illustrativeExample": "Look at the three stacked arcades: Doric columns on the ground, Ionic in the middle, and Corinthian on top—an easy textbook lesson in classical Western architecture.",
+        "facts": [
+          "A massive retractable canvas awning (velarium) shaded spectators from the Roman sun.",
+          "The arena floor concealed a complex underground maze of corridors and lifts (hypogeum).",
+          "Despite earthquakes and stone quarrying, much of its monumental facade still towers today."
+        ],
+        "photoCredit": "Photo by FeaturedPics • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "கொலோசியம்",
+        "subtitle": "ரோம், இத்தாலி • பண்டைய ரோமானிய அரங்கம்",
+        "explanation": "கி.பி. 80-இல் நிறைவடைந்த கொலோசியம், சுமார் 50,000 பார்வையாளர்கள் அமர்ந்து பார்க்கக்கூடிய மிகப்பெரிய பண்டைய ரோமானிய நீள்வட்ட அரங்கமாகும்.",
+        "culturalConnection": "இதன் நுழைவாயில் வளைவு அமைப்பே இன்றைய நவீன விளையாட்டு மைதானங்களின் கூட்ட மேலாண்மை வடிவமைப்பிற்கு அடித்தளமாக அமைந்தது.",
+        "historicalImportance": "ரோமானியக் கான்கிரீட் தொழில்நுட்பம், பொறியியல் மற்றும் நகரக் கட்டிடக்கலையின் சின்னமாக யுனெஸ்கோவால் பாதுகாக்கப்படுகிறது.",
+        "illustrativeExample": "மூன்று அடுக்குத் தூண்களைக் கவனியுங்கள்: கீழே டோரிக், நடுவில் அயோனிக், மேலே கொரிந்தியப் பாணிகள் அடுத்தடுத்து அமைந்துள்ளன.",
+        "facts": [
+          "வெயிலிலிருந்து பார்வையாளர்களைப் பாதுகாக்கப் பெரிய துணிக் கூரை (வெலாரியம்) இருந்தது.",
+          "மைதானத்தின் கீழே சுரங்கப் பாதைகளும் தூக்கிகளும் கொண்ட அமைப்பு செயல்பட்டது.",
+          "நிலநடுக்கங்களைத் தாண்டியும் இரண்டாயிரம் ஆண்டுகளாகக் கம்பீரமாக நிற்கிறது."
+        ],
+        "photoCredit": "Photo by FeaturedPics • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "कोलोसियम",
+        "subtitle": "रोम, इटली • प्राचीन रोमन एम्फीथिएटर",
+        "explanation": "रोम के फ्लेवियन सम्राटों द्वारा निर्मित यह अंडाकार विशाल रंगमंच लगभग 50,000 दर्शकों को समाहित कर सकता था।",
+        "culturalConnection": "इसके संख्याबद्ध प्रवेश मेहराबों की प्रणाली आज दुनिया भर के आधुनिक खेल स्टेडियमों के डिज़ाइन की प्रेरणा है।",
+        "historicalImportance": "अब तक निर्मित सबसे बड़ा प्राचीन एम्फीथिएटर होने के कारण यह रोमन इंजीनियरिंग और वास्तुकला की अद्भुत उपलब्धि है।",
+        "illustrativeExample": "बाहरी दीवार के तीन स्तर देखें: नीचे डोरिक, बीच में आयोनिक और ऊपर कोरिंथियन स्तंभों का क्लासिक क्रम दिखता है।",
+        "facts": [
+          "धूप से बचाव के लिए इसके ऊपर एक विशाल कपड़े की छत (वेलारियम) लगाई जाती थी।",
+          "मैदान के नीचे सुरंगों और लिफ्टों का जटिल तंत्र मौजूद था।",
+          "भूकंपों के बाद भी इसकी भव्य संरचना करीब 2,000 वर्षों से खड़ी है।"
+        ],
+        "photoCredit": "Photo by FeaturedPics • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "great_wall",
+    "category": "architecture",
+    "era": "Multiple Dynasties (7th c. BCE–17th c. CE)",
+    "region": "Global",
+    "state": "China",
+    "latitude": 40.4319,
+    "longitude": 116.5704,
+    "yearLabel": "Ming Era",
+    "assetImage": "assets/images/heritage/great_wall.jpg",
+    "localized": {
+      "en": {
+        "title": "Great Wall of China",
+        "subtitle": "Jinshanling section, China • Ridge-line stone fortification",
+        "explanation": "Stretching thousands of kilometres across rugged mountains and valleys, the Great Wall is a network of defensive walls, watchtowers, and beacon stations built across successive Chinese dynasties.",
+        "culturalConnection": "Beyond defense, its protected corridors supported trade, border communication via smoke signals, and the movement of merchants along the historic Silk Road.",
+        "historicalImportance": "One of humanity’s greatest collective engineering feats, demonstrating adaptive construction using local stone, brick, earth, and mountain ridgelines.",
+        "illustrativeExample": "Notice the watchtowers perched on every crest: guards used smoke during daylight and firelight at night to relay warnings across mountain ranges in minutes.",
+        "facts": [
+          "Combined walls and branches exceed 21,000 kilometres when measured together.",
+          "Sticky rice mortar helped strengthen select Ming Dynasty brick sections.",
+          "The Jinshanling ridge combines both restored and unrestored historic masonry."
+        ],
+        "photoCredit": "Photo by Severin.stalder • Wikimedia Commons (CC BY-SA 3.0)"
+      },
+      "ta": {
+        "title": "சீனப் பெருஞ்சுவர்",
+        "subtitle": "ஜின்ஷான்லிங், சீனா • மலைத்தொடர் பாதுகாப்புச் சுவர்",
+        "explanation": "மலைகள் மற்றும் பள்ளத்தாக்குகளின் வழியாக ஆயிரக்கணக்கான கிலோமீட்டர்கள் நீளும் சீனப் பெருஞ்சுவர், பல அரச வம்சங்களால் கட்டப்பட்ட பாதுகாப்பு அரணாகும்.",
+        "culturalConnection": "பாதுகாப்பைத் தாண்டி பட்டுப்பாதை வர்த்தகப் பாதுகாப்பு மற்றும் புகைச் சைகை மூலம் செய்திப் பரிமாற்றத்திற்கும் இது உதவியது.",
+        "historicalImportance": "உள்ளூர் கல், செங்கல் மற்றும் மலை முகடுகளைப் பயன்படுத்தி மனிதர்கள் உருவாக்கிய மிகப்பெரிய பொறியியல் சாதனைகளில் ஒன்றாகும்.",
+        "illustrativeExample": "ஒவ்வொரு மலை உச்சியிலும் உள்ள கண்காணிப்புக் கோபுரங்கள், பகலில் புகையாலும் இரவில் தீயாலும் தகவல்களை விரைவாகப் பரிமாறின.",
+        "facts": [
+          "அனைத்துப் பிரிவுகளையும் சேர்த்தால் இதன் மொத்த நீளம் 21,000 கி.மீ.-க்கும் அதிகம்.",
+          "மிங் வம்சக் காலச் சுவர்களில் ஒட்டும் அரிசி கலந்த சுண்ணாம்பு வலிமைக்காகப் பயன்படுத்தப்பட்டது.",
+          "ஜின்ஷான்லிங் பகுதி மலை அழகோடு கூடிய பழமையான சுவர்ப் பகுதிகளைக் கொண்டுள்ளது."
+        ],
+        "photoCredit": "Photo by Severin.stalder • Wikimedia Commons (CC BY-SA 3.0)"
+      },
+      "hi": {
+        "title": "चीन की विशाल दीवार",
+        "subtitle": "जिनशानलिंग, चीन • पर्वत शिखर सुरक्षा प्राचीर",
+        "explanation": "ऊँचे पहाड़ों और घाटियों से गुज़रती चीन की विशाल दीवार अनेक चीनी राजवंशों द्वारा बनाई गई दीवारों, बुर्जों और संचार चौकियों की श्रृंखला है।",
+        "culturalConnection": "रक्षा के साथ-साथ इसने ऐतिहासिक रेशम मार्ग पर व्यापार सुरक्षा और सीमा संचार में भी महत्वपूर्ण भूमिका निभाई।",
+        "historicalImportance": "स्थानीय पत्थर, ईंट और पहाड़ी भूगोल का उपयोग करते हुए यह मानव इतिहास की सबसे विशाल इंजीनियरिंग उपलब्धियों में से एक है।",
+        "illustrativeExample": "हर ऊँची चोटी पर बने प्रहरी बुर्जों को देखें: दिन में धुएँ और रात में आग से कुछ ही मिनटों में संदेश दूर तक भेजे जाते थे।",
+        "facts": [
+          "सभी शाखाओं को मिलाकर इसकी कुल लंबाई 21,000 किलोमीटर से अधिक है।",
+          "मिंग काल के हिस्सों में मज़बूती के लिए चिपचिपे चावल के गारे का उपयोग हुआ।",
+          "जिनशानलिंग क्षेत्र में संरक्षित और प्राचीन दोनों तरह की दीवारें दिखती हैं।"
+        ],
+        "photoCredit": "Photo by Severin.stalder • Wikimedia Commons (CC BY-SA 3.0)"
+      }
+    }
+  },
+  {
+    "id": "egyptian_pyramids",
+    "category": "monument",
+    "era": "Old Kingdom Egypt (c. 2570 BCE)",
+    "region": "Global",
+    "state": "Giza, Egypt",
+    "latitude": 29.9792,
+    "longitude": 31.1342,
+    "yearLabel": "2570 BCE",
+    "assetImage": "assets/images/heritage/egyptian_pyramids.jpg",
+    "localized": {
+      "en": {
+        "title": "Great Pyramid of Giza",
+        "subtitle": "Giza Plateau, Egypt • Oldest surviving Wonder of the World",
+        "explanation": "Built for Pharaoh Khufu more than 4,500 years ago, the Great Pyramid rises from the desert plateau as a precision-aligned monument assembled from roughly 2.3 million limestone and granite blocks.",
+        "culturalConnection": "Archaeological worker villages near Giza reveal organized bakeries, housing, and medical care—showing the pyramids were built by skilled, respected Egyptian teams.",
+        "historicalImportance": "The only surviving Wonder of the Ancient World, it held the title of tallest human-made structure for nearly 3,800 years.",
+        "illustrativeExample": "Observe the stepped golden limestone core today: originally it gleamed bright white beneath smooth outer casing stones aligned to true north.",
+        "facts": [
+          "Its base is aligned almost perfectly with the four cardinal directions (north, south, east, west).",
+          "The pyramid originally stood about 146.6 metres high.",
+          "Its internal burial chamber uses massive granite beams hauled over 800 km down the Nile."
+        ],
+        "photoCredit": "Photo by Douwe C. van der Zee • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "ta": {
+        "title": "கீசா பெரும்கூம்பு (பிரமிடு)",
+        "subtitle": "கீசா, எகிப்து • பண்டைய உலகின் நிலைத்திருக்கும் அதிசயம்",
+        "explanation": "4,500 ஆண்டுகளுக்கு முன் பாரோ குஃபுவிற்காகக் கட்டப்பட்ட கீசா பிரமிடு, சுமார் 23 லட்சம் சுண்ணாம்பு மற்றும் கருங்கல் தொகுதிகளால் உருவானது.",
+        "culturalConnection": "அருகிலுள்ள தொழிலாளர் கிராம அகழாய்வுகள், திறமையான கைவினைஞர்களும் திட்டமிட்ட சமூக அமைப்பும் இதனை உருவாக்கியதை உறுதிப்படுத்துகின்றன.",
+        "historicalImportance": "பண்டைய உலகின் ஏழு அதிசயங்களில் இன்றும் நிலைத்திருக்கும் ஒரே அதிசயம் இதுவாகும்.",
+        "illustrativeExample": "இன்று தங்க நிறப் படிகளாகத் தெரியும் இது, பழைய காலத்தில் மென்மையான வெள்ளைக் கற்களால் மூடப்பட்டு ஒளிர்ந்தது.",
+        "facts": [
+          "இதன் அடித்தளம் வடக்கு, தெற்கு, கிழக்கு, மேற்கு திசைகளுடன் மிகத் துல்லியமாகப் பொருந்தியுள்ளது.",
+          "தொடக்கத்தில் இதன் உயரம் சுமார் 146.6 மீட்டராக இருந்தது.",
+          "கிட்டத்தட்ட 3,800 ஆண்டுகள் உலகின் மிக உயர்ந்த மனிதக் கட்டுமானமாகத் திகழ்ந்தது."
+        ],
+        "photoCredit": "Photo by Douwe C. van der Zee • Wikimedia Commons (CC BY-SA 4.0)"
+      },
+      "hi": {
+        "title": "गीज़ा का महान पिरामिड",
+        "subtitle": "गीज़ा, मिस्र • प्राचीन विश्व का एकमात्र जीवित अजूबा",
+        "explanation": "लगभग 4,500 वर्ष पूर्व फ़राओ खुफ़ू के लिए निर्मित यह विशाल पिरामिड करीब 23 लाख चूना-पत्थर और ग्रेनाइट ब्लॉकों को सटीकता से जोड़कर बनाया गया है।",
+        "culturalConnection": "आसपास के कारीगर गाँवों के प्रमाण बताते हैं कि यह कुशल, संगठित और सम्मानित श्रमिक दलों की सामूहिक कला का परिणाम था।",
+        "historicalImportance": "यह प्राचीन विश्व के सात अजूबों में से एकमात्र सुरक्षित स्मारक है और लगभग 3,800 वर्षों तक सबसे ऊँची मानव निर्मित संरचना रहा।",
+        "illustrativeExample": "आज सीढ़ीदार सुनहरा दिखने वाला यह पिरामिड कभी चिकने सफेद पत्थर से ढका था जो रेगिस्तानी धूप में चमकता था।",
+        "facts": [
+          "इसका आधार चारों मुख्य दिशाओं के साथ अत्यंत सटीक रूप से संरेखित है।",
+          "मूल निर्माण के समय इसकी ऊँचाई लगभग 146.6 मीटर थी।",
+          "भीतरी कक्ष के भारी ग्रेनाइट पत्थर नील नदी के रास्ते 800 किमी से अधिक दूर से लाए गए।"
+        ],
+        "photoCredit": "Photo by Douwe C. van der Zee • Wikimedia Commons (CC BY-SA 4.0)"
+      }
+    }
+  },
+  {
+    "id": "banarasi_heritage",
+    "category": "living_heritage",
+    "era": "Living Ancient City (Since 1st millennium BCE)",
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "latitude": 25.3068,
+    "longitude": 83.0099,
+    "yearLabel": "Living City",
+    "assetImage": "assets/images/heritage/banarasi_heritage.jpg",
+    "localized": {
+      "en": {
+        "title": "Banarasi Heritage (Varanasi Ghats)",
+        "subtitle": "Varanasi, Uttar Pradesh • Sacred Ganga riverfront & silk craft",
+        "explanation": "Rising along the sweeping crescent of the River Ganges, Varanasi’s historic sandstone ghats (steps) frame one of the world’s oldest continuously inhabited cultural cities.",
+        "culturalConnection": "Banarasi heritage weaves together classical music, morning boat songs, evening Ganga Aarti lamps, and world-renowned Banarasi silk handloom weaving preserved in neighborhood lanes.",
+        "historicalImportance": "Over 80 riverside ghats—including Ahilya, Dashashwamedh, and Assi—document centuries of architecture, scholarship, devotion, and community life along the water.",
+        "illustrativeExample": "Study the sandstone steps at sunrise: boats drift quietly past terraced palaces while weavers in the old alleys behind begin the rhythmic click of wooden handlooms.",
+        "facts": [
+          "Banarasi brocade silk is protected with a Geographical Indication (GI) tag.",
+          "Ahilya Ghat honors Queen Ahilyabai Holkar’s 18th-century architectural patronage.",
+          "Varanasi has been celebrated for millennia as a center of philosophy, music, and literature."
+        ],
+        "photoCredit": "Photo by Ken Wieland • Wikimedia Commons (CC BY-SA 2.0)"
+      },
+      "ta": {
+        "title": "பனாரசி பாரம்பரியம் (வாரணாசி படித்துறைகள்)",
+        "subtitle": "வாரணாசி, உத்தரப் பிரதேசம் • கங்கைக் கரை மற்றும் பட்டு நெசவு",
+        "explanation": "கங்கை நதியின் வளைவுக் கரையில் அமைந்துள்ள வாரணாசி படித்துறைகள், உலகின் மிகப் பழமையான தொடர்ச்சியாக மக்கள் வாழும் பண்பாட்டு நகரங்களில் ஒன்றாகும்.",
+        "culturalConnection": "கங்கை ஆரத்தி, செவ்வியல் இசை, இலக்கியம் மற்றும் உலகப் புகழ்பெற்ற பனாரசி கைத்தறிப் பட்டு நெசவு கலை ஆகியவை இந்நகரின் உயிர்நாடியாகத் திகழ்கின்றன.",
+        "historicalImportance": "அகில்யா, தசாஸ்வமேத, அஸ்ஸி உள்ளிட்ட 80-க்கும் மேற்பட்ட படித்துறைகள் பல நூற்றாண்டுக் கட்டிடக்கலையையும் சமூக வாழ்வையும் பதிவு செய்கின்றன.",
+        "illustrativeExample": "அதிகாலையில் படகிலிருந்து பார்த்தால் படிக்கட்டு அரண்மனைகளும், பின்புறத் தெருக்களில் பட்டு நெசவு ஓசையும் வாழும் பாரம்பரியத்தை உணர்த்தும்.",
+        "facts": [
+          "பனாரசி பட்டு நெசவுக்கு புவிசார் குறியீடு (GI Tag) வழங்கப்பட்டுள்ளது.",
+          "அகில்யா படித்துறை 18-ஆம் நூற்றாண்டு அரசி அகில்யாபாய் ஹோல்கரின் கொடையாகும்.",
+          "தத்துவம், இசை மற்றும் கல்விக்கு ஆயிரக்கணக்கான ஆண்டுகளாக மையமாக உள்ளது."
+        ],
+        "photoCredit": "Photo by Ken Wieland • Wikimedia Commons (CC BY-SA 2.0)"
+      },
+      "hi": {
+        "title": "बनारसी विरासत (वाराणसी के घाट)",
+        "subtitle": "वाराणसी, उत्तर प्रदेश • पवित्र गंगा तट और रेशम बुनाई",
+        "explanation": "गंगा नदी के अर्धचंद्राकार तट पर बने वाराणसी के ऐतिहासिक बलुआ पत्थर के घाट विश्व के सबसे प्राचीन निरंतर बसे सांस्कृतिक नगरों में से एक की पहचान हैं।",
+        "culturalConnection": "बनारसी विरासत में शास्त्रीय संगीत, सुबह की नौका यात्रा, संध्या गंगा आरती और विश्वप्रसिद्ध बनारसी हथकरघा रेशम बुनाई की परंपराएँ रची-बसी हैं।",
+        "historicalImportance": "अहिल्या, दशाश्वमेध और अस्सी सहित 80 से अधिक घाट शताब्दियों की वास्तुकला, विद्वत्ता और लोकजीवन को संजोए हुए हैं।",
+        "illustrativeExample": "भोर में नाव से घाटों को देखें: सामने पत्थर की सीढ़ियाँ और महल चमकते हैं, जबकि भीतर की गलियों में करघों की मधुर लय सुनाई देती है।",
+        "facts": [
+          "बनारसी ब्रोकेड रेशम को भौगोलिक संकेतक (GI टैग) प्राप्त है।",
+          "अहिल्या घाट 18वीं सदी की महारानी अहिल्याबाई होल्कर के संरक्षण का प्रतीक है।",
+          "वाराणसी सहस्राब्दियों से दर्शन, संगीत और साहित्य का प्रमुख केंद्र रहा है।"
+        ],
+        "photoCredit": "Photo by Ken Wieland • Wikimedia Commons (CC BY-SA 2.0)"
+      }
+    }
+  }
+]
