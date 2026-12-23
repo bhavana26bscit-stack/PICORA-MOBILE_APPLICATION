@@ -1,0 +1,11 @@
+# Local secrets & generated build outputs
+local.properties
+keystore.properties
+firebase.properties
+google-services.json
+app/google-services.json
+*.jks
+*.keystore
+build/
+.gradle/
+app/build/
